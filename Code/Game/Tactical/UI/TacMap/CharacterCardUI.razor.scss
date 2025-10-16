@@ -1,0 +1,70 @@
+CharacterCardUI {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	justify-content: center;
+	align-items: center;
+	font-weight: bold;
+	border-radius: 20px;
+	font-family: 'OCR A';
+
+
+	.background {
+		height: 100%;
+		width: 100%;
+		background-image: url("ui/tactical/character card/soldiercard.
+		");
+	}
+
+	.health-bar {
+		left: 12%;
+		top: 56%;
+		position: absolute;
+		border-radius: 40px;
+		border-color: rgba(136, 129, 122, 1);
+		border-width: 11px;
+		width: 71%;
+		height: 12%;
+	}
+
+	.health-fill {
+		position: absolute;
+		border-radius: 40px;
+		background-color: red;
+		width: 100%;
+		height: 100%;
+	}
+
+	.health-text {
+		right: 1%;
+		top: 55%;
+		position: absolute;
+		width: 150px;
+		height: 50px;
+		color: red;
+		font-weight: bold;
+		font-size: 50px;
+	}
+
+
+	.tu-bar {
+		left: 12%;
+		bottom: 62%;
+		position: absolute;
+		border-radius: 40px;
+		border-color: rgba(136, 129, 122, 1);
+		border-width: 11px;
+		width: 71%;
+		height: 12%;
+	}
+
+	.tu-fill {
+		position: absolute;
+		border-radius: 40px;
+		background-color: rgba(68, 252, 103, 1);
+		width: 100%;
+		height: 100%;
+	}
+}

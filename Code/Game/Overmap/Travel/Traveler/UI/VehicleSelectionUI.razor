@@ -1,0 +1,88 @@
+@using Sandbox;
+@using Sandbox.UI;
+@inherits PanelComponent
+@namespace Sandbox
+
+
+<root>
+	@if (ShouldShow) {
+		<div class="vehicle-container">
+			<div class="close-button" @onclick="@(Close)">X</div>
+
+			<div class="vehicle-name">@(TargetVehicle.VehicleName)</div>
+
+			<div class="vehicle-stats-container">
+
+				<div class="vehicle-health stat-row">
+					<span class="stat-label">Health</span>
+					<div class="stats-bar">
+						<div class="health-fill" style="width: @((TargetVehicle.Health * 100 / TargetVehicle.MaxHealth).ToString("0.#"))%;"></div>
+					</div>
+				</div>
+
+				<div class="vehicle-fuel stat-row">
+					<span class="stat-label">Fuel</span>
+					<div class="stats-bar">
+						<div class="fuel-fill" style="width: @((TargetVehicle.Fuel * 100 / TargetVehicle.MaxFuel).ToString("0.#"))%;"></div>
+					</div>
+				</div>
+
+			</div>
+
+			<div class="crew-manifest">
+				@foreach (var soldier in Soldiers)
+				{
+					<button class="soldier-button">
+						<img src="sprites/soldiers/portraits/soldierwhite.png" class="soldier-icon portrait" />
+
+						<span class="soldier-name">@soldier.Ranks @soldier.LastName</span>
+
+						<div class="soldier-stats">
+							<div class="stat">
+								<img src="ui/traveler/soldiericons/hp.png" class="stat-icon" />
+								<span>@soldier.Health</span>
+							</div>
+							<div class="stat">
+								<img src="ui/traveler/soldiericons/scope.png" class="stat-icon" />
+								<span>@soldier.Aim</span>
+							</div>
+							<div class="stat">
+								<img src="ui/traveler/soldiericons/timeunits.png" class="stat-icon" />
+								<span>@soldier.MaxTimeUnits</span>
+							</div>
+						</div>
+					</button>
+
+				}
+			</div>
+
+		</div>
+	}
+</root>
+
+
+
+@code
+{
+
+	[Property] public bool ShouldShow = true;
+	[Property] public Vehicle TargetVehicle = null;
+	[Property] public List<Soldier> Soldiers => TargetVehicle?.Occupants ?? new();
+
+	public void Close()
+	{
+		ShouldShow = false;
+
+	}
+
+	public void Open(Vehicle targetVehicle)
+	{
+		TargetVehicle = targetVehicle;
+		ShouldShow = true;
+	}
+
+	/// <summary>
+	/// the hash determines if the system should be rebuilt. If it changes, it will be rebuilt
+	/// </summary>
+	protected override int BuildHash() => System.HashCode.Combine( ShouldShow, TargetVehicle, TargetVehicle.Health, TargetVehicle.Fuel );
+}

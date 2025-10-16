@@ -1,0 +1,17 @@
+{
+  "Animations": [
+    {
+      "Name": "Default",
+      "FrameRate": 15,
+      "Origin": "0.5,0.5",
+      "LoopMode": "Loop",
+      "Frames": [
+        {
+          "Texture": "sprites/parallax/forest_back.vtex"
+        }
+      ]
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

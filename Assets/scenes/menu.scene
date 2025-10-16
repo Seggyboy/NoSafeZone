@@ -1,0 +1,495 @@
+{
+  "__guid": "d80d26d2-c78d-4387-aeb0-3fe9aae456ff",
+  "GameObjects": [
+    {
+      "__guid": "cc28528a-1a08-4e11-8edd-e2890f064575",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "UI",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.MainMenu",
+          "__guid": "9e843f81-f43e-4aac-9ad5-803934b606a0",
+          "__enabled": true,
+          "GameManager": null,
+          "MyStringValue": "Hello World!",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null
+        },
+        {
+          "__type": "Sandbox.ScreenPanel",
+          "__guid": "c37d76e4-8034-4a6d-b134-105a371ef5db",
+          "__enabled": true,
+          "AutoScreenScale": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Opacity": 1,
+          "Scale": 1,
+          "ScaleStrategy": "ConsistentHeight",
+          "TargetCamera": null,
+          "ZIndex": 100
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "4346f1d3-0adb-4786-91bc-679848bfeaba",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Camera",
+      "Position": "-535.959,0,100",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "maincamera",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.CameraComponent",
+          "__guid": "6bb2e2f4-c4e3-4d13-a274-137fb8f36276",
+          "__enabled": true,
+          "BackgroundColor": "0.33333,0.46275,0.52157,1",
+          "ClearFlags": "All",
+          "EnablePostProcessing": true,
+          "FieldOfView": 60,
+          "FovAxis": "Horizontal",
+          "IsMainCamera": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Orthographic": false,
+          "OrthographicHeight": 3000,
+          "PostProcessAnchor": null,
+          "Priority": 1,
+          "RenderExcludeTags": "",
+          "RenderTags": "",
+          "TargetEye": "None",
+          "Viewport": "0,0,1,1",
+          "ZFar": 67273,
+          "ZNear": 10
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "067aa696-2d63-4680-860b-e8f45a14b9c9",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "GameInitializer",
+      "Position": "515.1025,-10071.49,-17.65901",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Init",
+          "__guid": "e12cbc58-6b1c-439a-8ec8-cacf4d957ae9",
+          "__enabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "StoryEvents": []
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "12d20b62-0dee-42b6-9075-51a788a37031",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "ResourceManager",
+      "Position": "152.8294,-8970.688,-154.9131",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "ResourceTracker",
+          "__guid": "2d8f9fa4-de57-4b05-9abb-4d36720308c2",
+          "__enabled": true,
+          "Ammo": 0,
+          "CurrentWeight": 0,
+          "Food": 0,
+          "Fuel": 0,
+          "isInitialized": false,
+          "MaxCarryCapacity": 0,
+          "MaxFuel": 0,
+          "Morale": 0,
+          "numHumvees": 2,
+          "numLMTVs": 2,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Soldiers": 32
+        },
+        {
+          "__type": "ResourceSimulator",
+          "__guid": "fa2cd159-ec5f-4f10-8a5b-dc74b7280627",
+          "__enabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SoldierTracker": null,
+          "Tracker": {
+            "_type": "component",
+            "component_id": "2d8f9fa4-de57-4b05-9abb-4d36720308c2",
+            "go": "12d20b62-0dee-42b6-9075-51a788a37031",
+            "component_type": "ResourceTracker"
+          },
+          "VehicleTracker": null
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "02f93c48-ed16-45cc-80f0-b86f2c2e60da",
+      "__version": 1,
+      "__Prefab": "prefabs/backend/systems.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "7c7aeb4e-ea38-405c-b6e7-fab3e6933bc3"
+            },
+            "Property": "GlobalVolume",
+            "Value": 0.3
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "99a6abe6-65dc-4d7c-a289-d470294a66b7": "02f93c48-ed16-45cc-80f0-b86f2c2e60da",
+        "7c7aeb4e-ea38-405c-b6e7-fab3e6933bc3": "1b66a7d3-e313-4833-8f9b-5e5468f920c7",
+        "7ff6180a-bdb4-4fa8-8b8f-aec4730e036e": "a0319e12-d912-4390-a6c7-4a4560917ba4"
+      }
+    },
+    {
+      "__guid": "8ce8f13e-e0ae-4d7d-a9dc-4155102ba43e",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "bush_large_dense",
+      "Position": "-1810.159,865.7117,6.754192",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "72d8955d-5f8e-4b24-b817-c03e56817ead",
+          "__enabled": true,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": "models/rust_nature/overgrowth/bush_large_dense.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "c1451030-7c6d-40c5-b27a-8435370fd28e",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "bush_large_spread",
+      "Position": "-1848.409,-42.65753,3.982035",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "bac4da95-a7ba-4622-94f3-27af8dd083ab",
+          "__enabled": true,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": "models/rust_nature/overgrowth/bush_large_spread.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "e969d128-8bb4-481f-aee3-6fe9e9eccc03",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "beech_bush_medium",
+      "Position": "-2196.472,485.8389,26.72281",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "bc96c170-cd52-49d9-ad6e-3da6f5816714",
+          "__enabled": true,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": "models/sbox_props/shrubs/beech/beech_bush_medium.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "946ae921-89a8-4205-9bf3-729c96d5ce5f",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "bush_medium_dense",
+      "Position": "-2212.302,17.01218,0.000007622225",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "a7147fd5-ba59-4fb4-ad6d-7e46e40d8c5a",
+          "__enabled": true,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": "models/rust_nature/overgrowth/bush_medium_dense.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "eda39f68-5960-4734-9bc1-4433e9564195",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "bush_sparse",
+      "Position": "-2380.676,626.4281,0.7618091",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "85f848dd-9c66-49e4-a1c2-ea0390b12de3",
+          "__enabled": true,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": "models/rust_nature/overgrowth/bush_sparse.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "ccc587b5-be65-4076-96d6-795d3add9982",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "SoldierTracker",
+      "Position": "-235.959,0,100",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "SoldierTracker",
+          "__guid": "ba473ad9-4e99-458b-b5dd-5bb22785c236",
+          "__enabled": true,
+          "AllSoldiers": [],
+          "Initialized": false,
+          "Leaders": [],
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SoldierCount": 0,
+          "VehicleRenderer": null
+        }
+      ],
+      "Children": []
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {},
+    "NavMesh": {
+      "Enabled": false,
+      "IncludeStaticBodies": true,
+      "IncludeKeyframedBodies": true,
+      "EditorAutoUpdate": true,
+      "AgentHeight": 64,
+      "AgentRadius": 16,
+      "AgentStepSize": 18,
+      "AgentMaxSlope": 40,
+      "ExcludedBodies": "",
+      "IncludedBodies": ""
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": null,
+  "Description": null,
+  "__references": [
+    "facepunch.beech_bush_medium#108299",
+    "rust.bush_large_dense#25050",
+    "rust.bush_large_spread#25051",
+    "rust.bush_medium_dense#25059",
+    "rust.bush_sparse#25065"
+  ],
+  "__version": 3
+}

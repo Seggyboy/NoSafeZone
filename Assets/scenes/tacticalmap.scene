@@ -1,0 +1,1976 @@
+{
+  "__guid": "8c2d17d0-db8d-4929-afbd-123b2985ac4c",
+  "GameObjects": [
+    {
+      "__guid": "c6e9bc71-396d-4cd5-8392-1e807dc4590c",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "SceneLoadManager",
+      "Position": "2804.762,1003.534,723.6787",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "TacticalSceneLoadManager",
+          "__guid": "83d26818-6b7b-439a-bc26-1bc114b8f092",
+          "__enabled": true,
+          "AStarManager": {
+            "_type": "component",
+            "component_id": "69d1cf3c-e8bf-497e-a036-84b123fa9023",
+            "go": "3534a77e-7a85-47c6-9be5-95c08230a6dc",
+            "component_type": "AStarManager"
+          },
+          "AudioMap": {
+            "_type": "component",
+            "component_id": "8a33f664-6838-4542-970c-f527461c8431",
+            "go": "ba78b9f5-45c4-44e0-b543-fe4b58581c9a",
+            "component_type": "AudioMap"
+          },
+          "battleMaster": {
+            "_type": "component",
+            "component_id": "ce2f72af-8c57-4061-bb8d-c8b5d90554af",
+            "go": "41192560-f441-4e5f-a8e2-c1761c2058c6",
+            "component_type": "BattleMaster"
+          },
+          "board": {
+            "_type": "component",
+            "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+            "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+            "component_type": "Board"
+          },
+          "BoardVoronoiBaker": {
+            "_type": "component",
+            "component_id": "8a7fa26f-358d-4dd1-bd42-d1425a04f3b1",
+            "go": "2948cb39-885a-4bb5-ae7f-e6049ced75d0",
+            "component_type": "BoardVoronoiBaker"
+          },
+          "EnemyVisibilityMap": {
+            "_type": "component",
+            "component_id": "d68ce473-47d1-453d-854e-cc70a7c98043",
+            "go": "23d3d048-721d-4f7e-997d-1f01ec152d00",
+            "component_type": "VisibilityMap"
+          },
+          "FogOfWar": {
+            "_type": "component",
+            "component_id": "e09972fd-eb0b-4d24-b41e-f3c5daa9ea1d",
+            "go": "e16d2cf9-d25a-4dfb-a63c-fd435eed448e",
+            "component_type": "FogOfWar"
+          },
+          "FoliagePlacerPro": {
+            "_type": "component",
+            "component_id": "41d38da9-81bd-4d43-b0b8-970120c4f018",
+            "go": "b4fb2649-7a7a-4604-a6e1-71748bf13794",
+            "component_type": "FoliagePlacerPro"
+          },
+          "GameManager": null,
+          "HeightClassMap": {
+            "_type": "component",
+            "component_id": "95507581-a592-46f3-85d6-14584b9525f2",
+            "go": "b27cda21-c44b-43aa-a800-db9eeb0cbb8f",
+            "component_type": "HeightClassMap"
+          },
+          "OccupancyMap": {
+            "_type": "component",
+            "component_id": "1dc889a0-c54a-4fa0-a7b5-13d25cff00ca",
+            "go": "0d1cc7ea-f8e6-4b56-8f4b-507d456370e5",
+            "component_type": "OccupancyMap"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Payload": null,
+          "PlayerVisibilityMap": {
+            "_type": "component",
+            "component_id": "d5eeb416-96b1-4875-8895-4594196f326a",
+            "go": "e968a2a2-3fdb-468e-9b6a-169809af7b8c",
+            "component_type": "VisibilityMap"
+          },
+          "TerrainFeatureMaps": {
+            "_type": "component",
+            "component_id": "938e5bd2-f375-4c72-a5ad-a24b139dc78d",
+            "go": "b4fb2649-7a7a-4604-a6e1-71748bf13794",
+            "component_type": "TerrainFeatureMaps"
+          },
+          "TerrainRenderChunks": {
+            "_type": "component",
+            "component_id": "e2d1f383-c980-4e7c-93f2-fd155acd4166",
+            "go": "6ddae240-fd0c-498b-9681-c4f9354179ca",
+            "component_type": "XenoTileRenderer"
+          }
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "72ab6f2c-5713-471c-89b6-a5436da12b02",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Scene Information",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SceneInformation",
+          "__guid": "3dcba616-2e72-4121-a5e0-d6f0b1c20f3c",
+          "__enabled": true,
+          "Author": null,
+          "Changes": null,
+          "Description": "",
+          "Group": null,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SceneTags": "",
+          "Title": "minimal",
+          "Version": null
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "27dc534e-57a2-4b27-b897-3867740fc60f",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "CameraPivot",
+      "Position": "0,0,871.5001",
+      "Rotation": "-0.09904577,0.2391176,0.3696438,0.8923991",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "IsometricController",
+          "__guid": "49785834-e3ed-4b7c-bfbd-c2e659a6eaa5",
+          "__enabled": true,
+          "BattleMaster": {
+            "_type": "component",
+            "component_id": "ce2f72af-8c57-4061-bb8d-c8b5d90554af",
+            "go": "41192560-f441-4e5f-a8e2-c1761c2058c6",
+            "component_type": "BattleMaster"
+          },
+          "Board": {
+            "_type": "component",
+            "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+            "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+            "component_type": "Board"
+          },
+          "BoundsPaddingTiles": 8,
+          "Camera": {
+            "_type": "component",
+            "component_id": "cf3cbf96-22b6-4be4-a5d0-672a96c17f9f",
+            "go": "3ee1c9f4-07be-4e0b-8b23-67bee2d8ec8a",
+            "component_type": "CameraComponent"
+          },
+          "ControllerActive": true,
+          "FogOfWarController": {
+            "_type": "component",
+            "component_id": "e09972fd-eb0b-4d24-b41e-f3c5daa9ea1d",
+            "go": "e16d2cf9-d25a-4dfb-a63c-fd435eed448e",
+            "component_type": "FogOfWar"
+          },
+          "HeightClassMap": {
+            "_type": "component",
+            "component_id": "95507581-a592-46f3-85d6-14584b9525f2",
+            "go": "b27cda21-c44b-43aa-a800-db9eeb0cbb8f",
+            "component_type": "HeightClassMap"
+          },
+          "HighLightedUnit": null,
+          "HighlightedVehicle": null,
+          "LastHighlightedIndex": -1,
+          "MaxPickDistance": 10000,
+          "Occupancy": {
+            "_type": "component",
+            "component_id": "1dc889a0-c54a-4fa0-a7b5-13d25cff00ca",
+            "go": "0d1cc7ea-f8e6-4b56-8f4b-507d456370e5",
+            "component_type": "OccupancyMap"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OrbitPitch": 10,
+          "PanSpeed": 1200,
+          "PathSpline": {
+            "Points": []
+          },
+          "PlayersTurn": true,
+          "PlayerUnits": null,
+          "PreloadRadiusTiles": 64,
+          "SelectedIndex": -1,
+          "SelectedUnit": null,
+          "SelectedVehicle": null,
+          "SelectedZ": 0,
+          "State": "MoveAction",
+          "TacticalMapHud": null,
+          "TargetUnit": null,
+          "TileHitTag": "terrain",
+          "zoom": 0.5,
+          "ZoomSpeed": 2
+        }
+      ],
+      "Children": [
+        {
+          "__guid": "3ee1c9f4-07be-4e0b-8b23-67bee2d8ec8a",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Camera",
+          "Position": "-132.2739,152.7342,969.6352",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.CameraComponent",
+              "__guid": "cf3cbf96-22b6-4be4-a5d0-672a96c17f9f",
+              "__enabled": true,
+              "BackgroundColor": "0.33333,0.46275,0.52157,1",
+              "ClearFlags": "All",
+              "FieldOfView": 60,
+              "FovAxis": "Horizontal",
+              "IsMainCamera": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Orthographic": false,
+              "OrthographicHeight": 1750,
+              "Priority": 1,
+              "RenderExcludeTags": "",
+              "RenderTags": "",
+              "TargetEye": "None",
+              "Viewport": "0,0,1,1",
+              "ZFar": 100000,
+              "ZNear": 1
+            },
+            {
+              "__type": "Sandbox.Bloom",
+              "__guid": "d73ef723-c888-41d4-802e-f797c79318be",
+              "__enabled": true,
+              "__version": 1,
+              "Gamma": 2.2,
+              "Mode": "Additive",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Strength": 0.5,
+              "Threshold": 1.25,
+              "Tint": "1,1,1,1"
+            },
+            {
+              "__type": "Sandbox.Tonemapping",
+              "__guid": "9d76f362-7227-40eb-a189-69353c780c46",
+              "__enabled": true,
+              "__version": 3,
+              "AutoExposureEnabled": true,
+              "ExposureCompensation": 0,
+              "ExposureMethod": "RGB",
+              "MaximumExposure": 2,
+              "MinimumExposure": 1,
+              "Mode": "HableFilmic",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Rate": 1
+            },
+            {
+              "__type": "Sandbox.Sharpen",
+              "__guid": "0bffee5e-19f2-41c4-88f9-faefbcce6bf4",
+              "__enabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Scale": 0.2
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "b200f8e3-1cfe-4ab7-9903-0b668ace2d5b",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Environment",
+      "Position": "1910.249,1132.434,99.34189",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "bfc59c12-1ed2-4f91-8956-a95a315eac3c",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Sun",
+          "Position": "-1910.249,-1132.434,-99.34189",
+          "Rotation": "-0.0729315,0.4822396,0.1305433,0.8631827",
+          "Scale": "1,1,1",
+          "Tags": "light_directional,light",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.DirectionalLight",
+              "__guid": "d3659344-a90d-48fa-927a-095f70fe041f",
+              "__enabled": true,
+              "FogMode": "Enabled",
+              "FogStrength": 1,
+              "LightColor": "0.94419,0.97767,1,1",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Shadows": true,
+              "SkyColor": "0.2532,0.32006,0.35349,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "00344a8c-fa5e-45ae-b12a-10bb781a1dc3",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "2D Skybox",
+          "Position": "-1910.249,-1132.434,-99.34189",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "skybox",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.SkyBox2D",
+              "__guid": "de79e9e0-5c37-4c54-ac67-bfcdb1d5483b",
+              "__enabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "SkyIndirectLighting": true,
+              "SkyMaterial": "materials/skybox/skybox_dark_01.vmat",
+              "Tint": "1,1,1,1"
+            },
+            {
+              "__type": "Sandbox.EnvmapProbe",
+              "__guid": "f3e304db-baab-4c1a-a4ec-8442585c2d62",
+              "__enabled": true,
+              "Bounds": {
+                "Mins": "-512,-512,-512",
+                "Maxs": "512,512,512"
+              },
+              "DelayBetweenUpdates": 0.1,
+              "Feathering": 0.02,
+              "FrameInterval": 5,
+              "MaxDistance": 512,
+              "MultiBounce": false,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Projection": "Sphere",
+              "RenderDynamically": false,
+              "Resolution": "Small",
+              "Texture": "textures/cubemaps/default2.vtex",
+              "TintColor": "1,1,1,1",
+              "UpdateStrategy": "OnEnabled",
+              "ZFar": 4096,
+              "ZNear": 16
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "ceca3285-4728-4de1-b92b-da14a42e8f9c",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "UI",
+      "Position": "0,0,100",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.TacticalMapHud",
+          "__guid": "002a69e6-e9eb-4a21-8d93-43d4bfebcf18",
+          "__enabled": true,
+          "board": {
+            "_type": "component",
+            "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+            "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+            "component_type": "Board"
+          },
+          "Camera": {
+            "_type": "component",
+            "component_id": "cf3cbf96-22b6-4be4-a5d0-672a96c17f9f",
+            "go": "3ee1c9f4-07be-4e0b-8b23-67bee2d8ec8a",
+            "component_type": "CameraComponent"
+          },
+          "Controller": {
+            "_type": "component",
+            "component_id": "49785834-e3ed-4b7c-bfbd-c2e659a6eaa5",
+            "go": "27dc534e-57a2-4b27-b897-3867740fc60f",
+            "component_type": "IsometricController"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null
+        },
+        {
+          "__type": "Sandbox.ScreenPanel",
+          "__guid": "dc6d7581-9c89-4cad-8334-a7ca5ad3b28e",
+          "__enabled": true,
+          "AutoScreenScale": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Opacity": 1,
+          "Scale": 1,
+          "ScaleStrategy": "ConsistentHeight",
+          "TargetCamera": {
+            "_type": "component",
+            "component_id": "cf3cbf96-22b6-4be4-a5d0-672a96c17f9f",
+            "go": "3ee1c9f4-07be-4e0b-8b23-67bee2d8ec8a",
+            "component_type": "CameraComponent"
+          },
+          "ZIndex": 100
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "db9381b6-e394-4851-9ed7-e7e7e65d3cf6",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "WorldGen",
+      "Position": "337.5292,553.528,1627.366",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Board",
+          "Position": "-972.5673,-917.1749,-1151.544",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Board",
+              "__guid": "8cad2b88-f637-4168-affb-ada8ed08f435",
+              "__enabled": true,
+              "Height": 1,
+              "LayerWorldStep": 0,
+              "Length": 500,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Seed": 2,
+              "Width": 500,
+              "WorldOrigin": "0,0,0"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "2948cb39-885a-4bb5-ae7f-e6049ced75d0",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Voronoi",
+          "Position": "-573.4882,-553.528,-1527.366",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "BoardVoronoiBaker",
+              "__guid": "8a7fa26f-358d-4dd1-bd42-d1425a04f3b1",
+              "__enabled": true,
+              "Board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "ClearPreviousRoadTownFlags": true,
+              "MapStyle": "Rural",
+              "MaxTowns": 10,
+              "MinRegionAreaTiles": 200,
+              "MinTownSpacingTiles": 60,
+              "NeighborRadius": 60,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Regions": [],
+              "RegionSize": 250,
+              "ResidentialRegions": [],
+              "RoadHalfWidth": 2,
+              "SpawnTownObjects": true,
+              "TileRenderer": {
+                "_type": "component",
+                "component_id": "e2d1f383-c980-4e7c-93f2-fd155acd4166",
+                "go": "6ddae240-fd0c-498b-9681-c4f9354179ca",
+                "component_type": "XenoTileRenderer"
+              },
+              "TownModel": "models/buildings/residential/onestorytwo/house2.vmdl"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "b27cda21-c44b-43aa-a800-db9eeb0cbb8f",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Height",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "16,16,16",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "HeightClassMap",
+              "__guid": "95507581-a592-46f3-85d6-14584b9525f2",
+              "__enabled": true,
+              "ApplyPresetNow": false,
+              "ChunkSize": 64,
+              "ContinentScale": 64,
+              "DetailFrequency": 1,
+              "DomainWarpAmp": 1,
+              "HeightPower": 1.4,
+              "Length": 0,
+              "Levels": 25,
+              "MetersPerLevel": 12,
+              "MountainWeight": 0.65,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "PostBlurPasses": 0,
+              "Preset": "RockyCanyon",
+              "RidgeSharpness": 1.1,
+              "Seed": 12345,
+              "SlopeRef": 1.4,
+              "TerraceSteps": 0,
+              "Width": 0,
+              "WorldScale": 14
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "b4fb2649-7a7a-4604-a6e1-71748bf13794",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Nature",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "TerrainFeatureMaps",
+              "__guid": "938e5bd2-f375-4c72-a5ad-a24b139dc78d",
+              "__enabled": true,
+              "ActiveZ": 0,
+              "HeightMap": {
+                "_type": "component",
+                "component_id": "95507581-a592-46f3-85d6-14584b9525f2",
+                "go": "b27cda21-c44b-43aa-a800-db9eeb0cbb8f",
+                "component_type": "HeightClassMap"
+              },
+              "Length": 0,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "SunDir": "0.35,0.2,0.92",
+              "TileSize": 1,
+              "Width": 0
+            },
+            {
+              "__type": "FoliagePlacerPro",
+              "__guid": "41d38da9-81bd-4d43-b0b8-970120c4f018",
+              "__enabled": true,
+              "CoolWeight": 0.3,
+              "DrainWeight": 0.7,
+              "Features": {
+                "_type": "component",
+                "component_id": "938e5bd2-f375-4c72-a5ad-a24b139dc78d",
+                "go": "b4fb2649-7a7a-4604-a6e1-71748bf13794",
+                "component_type": "TerrainFeatureMaps"
+              },
+              "GenerateNow": false,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "SlopeSoftCutoff": 0.55,
+              "Species": [
+                {
+                  "Name": "Bushes",
+                  "Models": [
+                    {
+                      "Prefab": {
+                        "_type": "gameobject",
+                        "prefab": "prefabs/foliage/shrubs/bush.prefab"
+                      },
+                      "Weight": 1
+                    },
+                    {
+                      "Prefab": {
+                        "_type": "gameobject",
+                        "prefab": "prefabs/foliage/shrubs/bush2.prefab"
+                      },
+                      "Weight": 1
+                    }
+                  ],
+                  "Radius": 3,
+                  "Density": 1,
+                  "MinGrow": 0,
+                  "MinDrain": 0,
+                  "MaxSlope": 10,
+                  "SeedOffset": 0,
+                  "RandomYaw": true,
+                  "ScaleRange": "1,1"
+                },
+                {
+                  "Name": "Trees",
+                  "Models": [
+                    {
+                      "Prefab": {
+                        "_type": "gameobject",
+                        "prefab": "prefabs/foliage/trees/tree_1.prefab"
+                      },
+                      "Weight": 0.6
+                    },
+                    {
+                      "Prefab": {
+                        "_type": "gameobject",
+                        "prefab": "prefabs/foliage/trees/tree_2.prefab"
+                      },
+                      "Weight": 0.3
+                    },
+                    {
+                      "Prefab": {
+                        "_type": "gameobject",
+                        "prefab": "prefabs/foliage/trees/tree_3.prefab"
+                      },
+                      "Weight": 0.1
+                    }
+                  ],
+                  "Radius": 4,
+                  "Density": 1,
+                  "MinGrow": 0,
+                  "MinDrain": 0,
+                  "MaxSlope": 1,
+                  "SeedOffset": 0,
+                  "RandomYaw": true,
+                  "ScaleRange": "1,1"
+                }
+              ],
+              "TileSize": 0.5,
+              "ZLayer": 0
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "c48ee05a-5a9b-4ee8-aeb8-e9b7799a8247",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Pathfinding",
+      "Position": "337.5292,553.528,1627.366",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "0d1cc7ea-f8e6-4b56-8f4b-507d456370e5",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Occupancy",
+          "Position": "-573.4882,-553.528,-1527.366",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "OccupancyMap",
+              "__guid": "1dc889a0-c54a-4fa0-a7b5-13d25cff00ca",
+              "__enabled": true,
+              "Board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "3534a77e-7a85-47c6-9be5-95c08230a6dc",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "AStarManager",
+          "Position": "-3372.332,-1951.247,-643.322",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "AStarManager",
+              "__guid": "69d1cf3c-e8bf-497e-a036-84b123fa9023",
+              "__enabled": true,
+              "AccessibleCacheCapacity": 128,
+              "Board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "CacheCapacity": 256,
+              "MaxPathsPerFrame": 12,
+              "Occupancy": {
+                "_type": "component",
+                "component_id": "1dc889a0-c54a-4fa0-a7b5-13d25cff00ca",
+                "go": "0d1cc7ea-f8e6-4b56-8f4b-507d456370e5",
+                "component_type": "OccupancyMap"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Pathfinder": null,
+              "RangeCacheCapacity": 128
+            },
+            {
+              "__type": "AStarPathfinderAdapter",
+              "__guid": "cb280e2e-006f-42dc-ae8c-5d02e091eac6",
+              "__enabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "e79fab2b-d441-4f56-a202-274d76ddda70",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "MovementScheduler",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "MovementScheduler",
+              "__guid": "41d09b30-f853-411a-ba0b-a41d9b1b7394",
+              "__enabled": true,
+              "DefaultSpeed": 350,
+              "FootstepInterval": 0.22,
+              "FoWInterval": 0.08,
+              "HeightMap": {
+                "_type": "component",
+                "component_id": "95507581-a592-46f3-85d6-14584b9525f2",
+                "go": "b27cda21-c44b-43aa-a800-db9eeb0cbb8f",
+                "component_type": "HeightClassMap"
+              },
+              "HeightScale": 5,
+              "IgnoreTags": [
+                "character",
+                "unit",
+                "player"
+              ],
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "StandOff": 0,
+              "TraceDown": 4096,
+              "TraceUp": 2048,
+              "Use3DSegmentLength": true,
+              "UseTraceZ": true,
+              "UseVisualHeight": true
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "415215be-ed93-43cf-82ff-e8b802dcd57f",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "SensoryData",
+      "Position": "337.5292,553.528,1627.366",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "e968a2a2-3fdb-468e-9b6a-169809af7b8c",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "PlayerVisibilityMap",
+          "Position": "-17032.17,3845.858,8518.474",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "VisibilityMap",
+              "__guid": "d5eeb416-96b1-4875-8895-4594196f326a",
+              "__enabled": true,
+              "AccurateFOVPerCell": false,
+              "Board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "DebugAnnotateAngles": false,
+              "DebugDrawFOV": false,
+              "DebugLineSeconds": 5,
+              "DebugMaxLinesPerFrame": 1500,
+              "DebugSampleStride": 1,
+              "DebugUnitFilterId": -1,
+              "HeightEpsilonTan": 0.03,
+              "HeightMap": {
+                "_type": "component",
+                "component_id": "95507581-a592-46f3-85d6-14584b9525f2",
+                "go": "b27cda21-c44b-43aa-a800-db9eeb0cbb8f",
+                "component_type": "HeightClassMap"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "SpotterEyeHeight": 1.6,
+              "SpotterEyeHeightUnits": 100,
+              "UnitsPerMeter": 1,
+              "UseVisualHeight": true,
+              "VisualLevelLift": 5,
+              "VolumeBlockThreshold": 200
+            },
+            {
+              "__type": "VisDebugOverlay",
+              "__guid": "6ebfda1e-c928-455a-85df-05e708934d85",
+              "__enabled": true,
+              "Board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "Elevation": 6,
+              "EnabledOverlay": false,
+              "EnemyVis": {
+                "_type": "component",
+                "component_id": "d68ce473-47d1-453d-854e-cc70a7c98043",
+                "go": "23d3d048-721d-4f7e-997d-1f01ec152d00",
+                "component_type": "VisibilityMap"
+              },
+              "Fow": {
+                "_type": "component",
+                "component_id": "e09972fd-eb0b-4d24-b41e-f3c5daa9ea1d",
+                "go": "e16d2cf9-d25a-4dfb-a63c-fd435eed448e",
+                "component_type": "FogOfWar"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "PlayerVis": {
+                "_type": "component",
+                "component_id": "d5eeb416-96b1-4875-8895-4594196f326a",
+                "go": "e968a2a2-3fdb-468e-9b6a-169809af7b8c",
+                "component_type": "VisibilityMap"
+              },
+              "ShowEnemyMemory": false,
+              "ShowLetters": false,
+              "ShowPlayerMemory": false,
+              "Target": "Both",
+              "TileInset": 0.15,
+              "UpdateInterval": 0.15
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "23d3d048-721d-4f7e-997d-1f01ec152d00",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "EnemyVisibilityMap",
+          "Position": "-573.4882,-553.528,-1527.366",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "VisibilityMap",
+              "__guid": "d68ce473-47d1-453d-854e-cc70a7c98043",
+              "__enabled": true,
+              "AccurateFOVPerCell": false,
+              "Board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "DebugAnnotateAngles": false,
+              "DebugDrawFOV": false,
+              "DebugLineSeconds": 0.05,
+              "DebugMaxLinesPerFrame": 1500,
+              "DebugSampleStride": 1,
+              "DebugUnitFilterId": -1,
+              "HeightEpsilonTan": 0.03,
+              "HeightMap": null,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "SpotterEyeHeight": 1.6,
+              "SpotterEyeHeightUnits": 120,
+              "UnitsPerMeter": 1,
+              "UseVisualHeight": false,
+              "VisualLevelLift": 1,
+              "VolumeBlockThreshold": 200
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "2043ffb1-9865-4065-aeff-d93ed054d84c",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "FlowFields",
+          "Position": "-226.7905,1522.425,-1256.369",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "FlowFields",
+              "__guid": "49fd8d90-4e46-4059-9af6-728de6f8c2f8",
+              "__enabled": true,
+              "Board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "CacheCapacity": 32,
+              "MaxJobsPerFrame": 2,
+              "MaxNodeExpansionsPerFrame": 6000,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "WindowPadding": 8
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "ba78b9f5-45c4-44e0-b543-fe4b58581c9a",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "AudioMap",
+          "Position": "-5619.219,565.562,-380.8739",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "AudioMap",
+              "__guid": "8a33f664-6838-4542-970c-f527461c8431",
+              "__enabled": true,
+              "board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "DebugAudioHeatmap": false,
+              "DebugUpdateInterval": 0.25,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "049792e5-024d-48c0-ab21-0c84d4e0de7a",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "AI",
+      "Position": "337.5292,553.528,1627.366",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "41192560-f441-4e5f-a8e2-c1761c2058c6",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Battlemaster",
+          "Position": "-972.5673,-917.1749,-1151.544",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "BattleMaster",
+              "__guid": "ce2f72af-8c57-4061-bb8d-c8b5d90554af",
+              "__enabled": true,
+              "board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "EnemyType": "Zombie",
+              "flowFields": {
+                "_type": "component",
+                "component_id": "49fd8d90-4e46-4059-9af6-728de6f8c2f8",
+                "go": "2043ffb1-9865-4065-aeff-d93ed054d84c",
+                "component_type": "FlowFields"
+              },
+              "HeightClassMap": {
+                "_type": "component",
+                "component_id": "95507581-a592-46f3-85d6-14584b9525f2",
+                "go": "b27cda21-c44b-43aa-a800-db9eeb0cbb8f",
+                "component_type": "HeightClassMap"
+              },
+              "M249Prefab": {
+                "_type": "gameobject",
+                "prefab": "prefabs/combat/weapons/m249saw.prefab"
+              },
+              "M4Prefab": {
+                "_type": "gameobject",
+                "prefab": "prefabs/combat/weapons/m4a1.prefab"
+              },
+              "NumEnemies": 5,
+              "NumPlayerUnits": 5,
+              "Occupancy": {
+                "_type": "component",
+                "component_id": "1dc889a0-c54a-4fa0-a7b5-13d25cff00ca",
+                "go": "0d1cc7ea-f8e6-4b56-8f4b-507d456370e5",
+                "component_type": "OccupancyMap"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "opposingUnits": {
+                "_type": "component",
+                "component_id": "3a7a0bfe-345a-4e6b-a73a-4497ab0cfcb5",
+                "go": "7c7d84d2-a3dc-4997-8854-d40b4ef5ae48",
+                "component_type": "OpposingUnits"
+              },
+              "OpposingUnitsContainer": {
+                "_type": "gameobject",
+                "go": "e3545075-a338-487e-8b44-44e3861e7bcb"
+              },
+              "OpposingUnitsList": [],
+              "pathFinder": null,
+              "PlayerUnitCount": 0,
+              "playerUnits": {
+                "_type": "component",
+                "component_id": "9300e4e7-5b4e-4924-afd6-df4382703719",
+                "go": "58fc901a-e25d-4dc1-91a4-b5b72739e07e",
+                "component_type": "PlayerUnits"
+              },
+              "PlayerUnitsContainer": {
+                "_type": "gameobject",
+                "go": "419ed87e-6e3d-424a-8fae-1e9bdaa7a43d"
+              },
+              "PlayerUnitsList": [],
+              "SoldierPrefab": {
+                "_type": "gameobject",
+                "prefab": "prefabs/combat/humanunits/soldier.prefab"
+              },
+              "Soldiers": [],
+              "VehiclePrefabPath": "prefabs/combat/vehicles/m1151.prefab",
+              "VehiclePrefabRef": {
+                "_type": "gameobject",
+                "prefab": "prefabs/combat/vehicles/m1151.prefab"
+              },
+              "ZombieCount": 0
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "58fc901a-e25d-4dc1-91a4-b5b72739e07e",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "PlayerUnits",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "PlayerUnits",
+                  "__guid": "9300e4e7-5b4e-4924-afd6-df4382703719",
+                  "__enabled": true,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "7c7d84d2-a3dc-4997-8854-d40b4ef5ae48",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "OpposingUnits",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "OpposingUnits",
+                  "__guid": "3a7a0bfe-345a-4e6b-a73a-4497ab0cfcb5",
+                  "__enabled": true,
+                  "_activeZombies": [],
+                  "battleMaster": {
+                    "_type": "component",
+                    "component_id": "ce2f72af-8c57-4061-bb8d-c8b5d90554af",
+                    "go": "41192560-f441-4e5f-a8e2-c1761c2058c6",
+                    "component_type": "BattleMaster"
+                  },
+                  "Board": {
+                    "_type": "component",
+                    "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                    "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                    "component_type": "Board"
+                  },
+                  "EnemyVisInterval": 0.12,
+                  "FlowFields": {
+                    "_type": "component",
+                    "component_id": "49fd8d90-4e46-4059-9af6-728de6f8c2f8",
+                    "go": "2043ffb1-9865-4065-aeff-d93ed054d84c",
+                    "component_type": "FlowFields"
+                  },
+                  "FogOfWar": {
+                    "_type": "component",
+                    "component_id": "e09972fd-eb0b-4d24-b41e-f3c5daa9ea1d",
+                    "go": "e16d2cf9-d25a-4dfb-a63c-fd435eed448e",
+                    "component_type": "FogOfWar"
+                  },
+                  "KnownEnemy": [],
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "TickJitterMax": 0.06,
+                  "VisibilityScheduler": {
+                    "_type": "component",
+                    "component_id": "bacc6fa5-bc2d-4aff-a76c-462353139acf",
+                    "go": "90d4fc5a-4ddf-48ff-aca4-6e2cdf930a82",
+                    "component_type": "VisibilityScheduler"
+                  },
+                  "Voronoi": {
+                    "_type": "component",
+                    "component_id": "8a7fa26f-358d-4dd1-bd42-d1425a04f3b1",
+                    "go": "2948cb39-885a-4bb5-ae7f-e6049ced75d0",
+                    "component_type": "BoardVoronoiBaker"
+                  },
+                  "ZombieTurnTU": 25
+                }
+              ],
+              "Children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "__guid": "403d6c29-ffb1-4705-b19e-393ef6f9fd6e",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Rendering",
+      "Position": "337.5292,553.528,1627.366",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "6ddae240-fd0c-498b-9681-c4f9354179ca",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Visualizer",
+          "Position": "-573.4882,-553.528,-1527.366",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "XenoTileRenderer",
+              "__guid": "e2d1f383-c980-4e7c-93f2-fd155acd4166",
+              "__enabled": true,
+              "Board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "BuildAllOnAwake": true,
+              "BuildColliderToo": true,
+              "BuildsPerFrame": 2,
+              "ChunkSize": 32,
+              "DirtSide": {
+                "$compiler": "texture",
+                "$source": "imagefile",
+                "data": {
+                  "FilePath": "materials/terrain/ground089_2k-jpg/ground089_2k-jpg_color.jpg",
+                  "MaxSize": 4096,
+                  "ConvertHeightToNormals": false,
+                  "NormalScale": 1,
+                  "Rotate": 0,
+                  "FlipVertical": false,
+                  "FlipHorizontal": false,
+                  "Cropping": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "Padding": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "InvertColor": false,
+                  "Tint": "1,1,1,1",
+                  "Blur": 0,
+                  "Sharpen": 0,
+                  "Brightness": 1,
+                  "Contrast": 1,
+                  "Saturation": 1,
+                  "Hue": 0,
+                  "Colorize": false,
+                  "TargetColor": "1,1,1,1",
+                  "CacheToDisk": true
+                },
+                "compiled": "textures/generated/imagefile/ad59b2fdd909cfa0.vtex"
+              },
+              "DirtTop": {
+                "$compiler": "texture",
+                "$source": "imagefile",
+                "data": {
+                  "FilePath": "materials/terrain/ground089_2k-jpg/ground089_2k-jpg_color.jpg",
+                  "MaxSize": 4096,
+                  "ConvertHeightToNormals": false,
+                  "NormalScale": 1,
+                  "Rotate": 0,
+                  "FlipVertical": false,
+                  "FlipHorizontal": false,
+                  "Cropping": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "Padding": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "InvertColor": false,
+                  "Tint": "1,1,1,1",
+                  "Blur": 0,
+                  "Sharpen": 0,
+                  "Brightness": 1,
+                  "Contrast": 1,
+                  "Saturation": 1,
+                  "Hue": 0,
+                  "Colorize": false,
+                  "TargetColor": "1,1,1,1",
+                  "CacheToDisk": true
+                },
+                "compiled": "textures/generated/imagefile/ad59b2fdd909cfa0.vtex"
+              },
+              "GrassSide": {
+                "$compiler": "texture",
+                "$source": "imagefile",
+                "data": {
+                  "FilePath": "materials/terrain/grass005_2k-jpg/grass005_2k-jpg_color.jpg",
+                  "MaxSize": 4096,
+                  "ConvertHeightToNormals": false,
+                  "NormalScale": 1,
+                  "Rotate": 0,
+                  "FlipVertical": false,
+                  "FlipHorizontal": false,
+                  "Cropping": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "Padding": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "InvertColor": false,
+                  "Tint": "1,1,1,1",
+                  "Blur": 0,
+                  "Sharpen": 0,
+                  "Brightness": 1,
+                  "Contrast": 1,
+                  "Saturation": 1,
+                  "Hue": 0,
+                  "Colorize": false,
+                  "TargetColor": "1,1,1,1",
+                  "CacheToDisk": true
+                },
+                "compiled": "textures/generated/imagefile/206572c6d8e24e17.vtex"
+              },
+              "GrassTop": {
+                "$compiler": "texture",
+                "$source": "imagefile",
+                "data": {
+                  "FilePath": "materials/terrain/grass005_2k-jpg/grass005_2k-jpg_color.jpg",
+                  "MaxSize": 4096,
+                  "ConvertHeightToNormals": false,
+                  "NormalScale": 1,
+                  "Rotate": 0,
+                  "FlipVertical": false,
+                  "FlipHorizontal": false,
+                  "Cropping": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "Padding": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "InvertColor": false,
+                  "Tint": "1,1,1,1",
+                  "Blur": 0,
+                  "Sharpen": 0,
+                  "Brightness": 1,
+                  "Contrast": 1,
+                  "Saturation": 1,
+                  "Hue": 0,
+                  "Colorize": false,
+                  "TargetColor": "1,1,1,1",
+                  "CacheToDisk": true
+                },
+                "compiled": "textures/generated/imagefile/206572c6d8e24e17.vtex"
+              },
+              "HeightMap": {
+                "_type": "component",
+                "component_id": "95507581-a592-46f3-85d6-14584b9525f2",
+                "go": "b27cda21-c44b-43aa-a800-db9eeb0cbb8f",
+                "component_type": "HeightClassMap"
+              },
+              "HeightScale": 1,
+              "LayerZ": 0,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RockSide": {
+                "$compiler": "texture",
+                "$source": "imagefile",
+                "data": {
+                  "FilePath": "materials/terrain/rock061_2k-jpg/rock061_2k-jpg_color.jpg",
+                  "MaxSize": 4096,
+                  "ConvertHeightToNormals": false,
+                  "NormalScale": 1,
+                  "Rotate": 0,
+                  "FlipVertical": false,
+                  "FlipHorizontal": false,
+                  "Cropping": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "Padding": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "InvertColor": false,
+                  "Tint": "1,1,1,1",
+                  "Blur": 0,
+                  "Sharpen": 0,
+                  "Brightness": 1,
+                  "Contrast": 1,
+                  "Saturation": 1,
+                  "Hue": 0,
+                  "Colorize": false,
+                  "TargetColor": "1,1,1,1",
+                  "CacheToDisk": true
+                },
+                "compiled": "textures/generated/imagefile/98c6b4b755fb9375.vtex"
+              },
+              "RockTop": {
+                "$compiler": "texture",
+                "$source": "imagefile",
+                "data": {
+                  "FilePath": "materials/terrain/rock061_2k-jpg/rock061_2k-jpg_color.jpg",
+                  "MaxSize": 4096,
+                  "ConvertHeightToNormals": false,
+                  "NormalScale": 1,
+                  "Rotate": 0,
+                  "FlipVertical": false,
+                  "FlipHorizontal": false,
+                  "Cropping": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "Padding": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "InvertColor": false,
+                  "Tint": "1,1,1,1",
+                  "Blur": 0,
+                  "Sharpen": 0,
+                  "Brightness": 1,
+                  "Contrast": 1,
+                  "Saturation": 1,
+                  "Hue": 0,
+                  "Colorize": false,
+                  "TargetColor": "1,1,1,1",
+                  "CacheToDisk": true
+                },
+                "compiled": "textures/generated/imagefile/98c6b4b755fb9375.vtex"
+              },
+              "SandSide": {
+                "$compiler": "texture",
+                "$source": "imagefile",
+                "data": {
+                  "FilePath": "tiles/sand.png",
+                  "MaxSize": 4096,
+                  "ConvertHeightToNormals": false,
+                  "NormalScale": 1,
+                  "Rotate": 0,
+                  "FlipVertical": false,
+                  "FlipHorizontal": false,
+                  "Cropping": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "Padding": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "InvertColor": false,
+                  "Tint": "1,1,1,1",
+                  "Blur": 0,
+                  "Sharpen": 0,
+                  "Brightness": 1,
+                  "Contrast": 1,
+                  "Saturation": 1,
+                  "Hue": 0,
+                  "Colorize": false,
+                  "TargetColor": "1,1,1,1",
+                  "CacheToDisk": true
+                },
+                "compiled": "textures/generated/imagefile/658ccf1f01f373d6.vtex"
+              },
+              "SandTop": {
+                "$compiler": "texture",
+                "$source": "imagefile",
+                "data": {
+                  "FilePath": "tiles/sand.png",
+                  "MaxSize": 4096,
+                  "ConvertHeightToNormals": false,
+                  "NormalScale": 1,
+                  "Rotate": 0,
+                  "FlipVertical": false,
+                  "FlipHorizontal": false,
+                  "Cropping": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "Padding": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Right": 0,
+                    "Bottom": 0
+                  },
+                  "InvertColor": false,
+                  "Tint": "1,1,1,1",
+                  "Blur": 0,
+                  "Sharpen": 0,
+                  "Brightness": 1,
+                  "Contrast": 1,
+                  "Saturation": 1,
+                  "Hue": 0,
+                  "Colorize": false,
+                  "TargetColor": "1,1,1,1",
+                  "CacheToDisk": true
+                },
+                "compiled": "textures/generated/imagefile/658ccf1f01f373d6.vtex"
+              },
+              "TileMaterial": "materials/shaders/shadertest.vmat",
+              "TileSize": 100
+            },
+            {
+              "__type": "FoliageBatcher",
+              "__guid": "2a903d71-5c38-4595-8fcb-75dc9ca02048",
+              "__enabled": true,
+              "ChunkSize": 64,
+              "DisableWhenOffscreen": true,
+              "MaxVertsPerMesh": 60000,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Prototype": null,
+              "PrototypeMaterial": null
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "e16d2cf9-d25a-4dfb-a63c-fd435eed448e",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "FogOfWar",
+          "Position": "-419.6012,519.9219,-1175.531",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "FogOfWar",
+              "__guid": "e09972fd-eb0b-4d24-b41e-f3c5daa9ea1d",
+              "__enabled": true,
+              "ActiveZ": 0,
+              "BattleMaster": {
+                "_type": "component",
+                "component_id": "ce2f72af-8c57-4061-bb8d-c8b5d90554af",
+                "go": "41192560-f441-4e5f-a8e2-c1761c2058c6",
+                "component_type": "BattleMaster"
+              },
+              "Board": {
+                "_type": "component",
+                "component_id": "8cad2b88-f637-4168-affb-ada8ed08f435",
+                "go": "54eeb48e-b2ea-4197-96ee-d02dcb7d62a7",
+                "component_type": "Board"
+              },
+              "EnemyVis": {
+                "_type": "component",
+                "component_id": "d68ce473-47d1-453d-854e-cc70a7c98043",
+                "go": "23d3d048-721d-4f7e-997d-1f01ec152d00",
+                "component_type": "VisibilityMap"
+              },
+              "GodModePlayer": false,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "PlayerVis": {
+                "_type": "component",
+                "component_id": "d5eeb416-96b1-4875-8895-4594196f326a",
+                "go": "e968a2a2-3fdb-468e-9b6a-169809af7b8c",
+                "component_type": "VisibilityMap"
+              },
+              "VisibilityScheduler": {
+                "_type": "component",
+                "component_id": "bacc6fa5-bc2d-4aff-a76c-462353139acf",
+                "go": "90d4fc5a-4ddf-48ff-aca4-6e2cdf930a82",
+                "component_type": "VisibilityScheduler"
+              }
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "90d4fc5a-4ddf-48ff-aca4-6e2cdf930a82",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "VisibilityScheduler",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "VisibilityScheduler",
+              "__guid": "bacc6fa5-bc2d-4aff-a76c-462353139acf",
+              "__enabled": true,
+              "DecayEachFrame": false,
+              "MaxStepsPerFrame": 40000,
+              "MaxUnitsPerFrame": 100,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Vis": {
+                "_type": "component",
+                "component_id": "d5eeb416-96b1-4875-8895-4594196f326a",
+                "go": "e968a2a2-3fdb-468e-9b6a-169809af7b8c",
+                "component_type": "VisibilityMap"
+              }
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "156f8532-0c8b-42e7-a969-5ecdf377aeb5",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Commands",
+      "Position": "-28.28264,27.54962,20.3432",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "CommandSystem",
+          "__guid": "7471febd-dcfd-48b6-9831-f881ac2684ea",
+          "__enabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "419ed87e-6e3d-424a-8fae-1e9bdaa7a43d",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "PlayUnits",
+      "Position": "2446.231,7636.62,3045.403",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    },
+    {
+      "__guid": "e3545075-a338-487e-8b44-44e3861e7bcb",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "OpposingUnits",
+      "Position": "2446.231,7636.62,3045.403",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {
+      "Title": "minimal"
+    },
+    "NavMesh": {
+      "Enabled": false,
+      "IncludeStaticBodies": true,
+      "IncludeKeyframedBodies": true,
+      "EditorAutoUpdate": true,
+      "AgentHeight": 64,
+      "AgentRadius": 16,
+      "AgentStepSize": 18,
+      "AgentMaxSlope": 40,
+      "ExcludedBodies": "",
+      "IncludedBodies": ""
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": "minimal",
+  "Description": null,
+  "__references": [],
+  "__version": 3
+}

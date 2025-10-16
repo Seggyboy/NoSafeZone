@@ -1,0 +1,60 @@
+{
+  "RootObject": {
+    "__guid": "99a6abe6-65dc-4d7c-a289-d470294a66b7",
+    "__version": 1,
+    "Flags": 0,
+    "Name": "GameManager",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkInterpolation": true,
+    "NetworkOrphaned": 0,
+    "OwnerTransfer": 1,
+    "Components": [
+      {
+        "__type": "GameManager",
+        "__guid": "7ff6180a-bdb4-4fa8-8b8f-aec4730e036e",
+        "__enabled": true,
+        "CurrentState": "Menu",
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null
+      },
+      {
+        "__type": "MusicManager",
+        "__guid": "7c7aeb4e-ea38-405c-b6e7-fab3e6933bc3",
+        "__enabled": true,
+        "currentHandle": null,
+        "currentSoundEvent": null,
+        "GameManager": {
+          "_type": "component",
+          "component_id": "7ff6180a-bdb4-4fa8-8b8f-aec4730e036e",
+          "go": "99a6abe6-65dc-4d7c-a289-d470294a66b7",
+          "component_type": "GameManager"
+        },
+        "GlobalVolume": 0.7,
+        "lastKnownState": "Menu",
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null
+      }
+    ],
+    "Children": []
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "MenuPath": null,
+  "MenuIcon": null,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

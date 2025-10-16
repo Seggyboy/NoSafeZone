@@ -1,0 +1,197 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc29:version{3cec427c-1b0e-4d48-a90a-0436f33a6041} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "MaterialGroupList"
+				children = 
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps = [  ]
+						use_global_default = true
+						global_default_material = "materials/default.vmat"
+					},
+					{
+						_class = "MaterialGroup"
+						name = "grey_panel_wood"
+						remaps = 
+						[
+							{
+								from = "tiles/cinderblock.vmat"
+								to = "tiles/wood_paneling.vmat"
+							},
+							{
+								from = "materials/default.vmat"
+								to = "tiles/wood_paneling.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "blue_metal"
+						remaps = 
+						[
+							{
+								from = "tiles/cinderblock.vmat"
+								to = "tiles/sheetmetal.vmat"
+							},
+							{
+								from = "materials/default.vmat"
+								to = "tiles/sheetmetal.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "red_brick"
+						remaps = 
+						[
+							{
+								from = "materials/default.vmat"
+								to = "tiles/brick.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "stone_brick"
+						remaps = 
+						[
+							{
+								from = "tiles/cinderblock.vmat"
+								to = "tiles/brick_stone.vmat"
+							},
+							{
+								from = "materials/default.vmat"
+								to = "tiles/brick_stone.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "green_metal"
+						remaps = 
+						[
+							{
+								from = "tiles/cinderblock.vmat"
+								to = "tiles/greenmetal.vmat"
+							},
+							{
+								from = "materials/default.vmat"
+								to = "tiles/greenmetal.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "grey_panel_metal"
+						remaps = 
+						[
+							{
+								from = "tiles/cinderblock.vmat"
+								to = "tiles/insulated_metal_panel.vmat"
+							},
+							{
+								from = "materials/default.vmat"
+								to = "tiles/insulated_metal_panel.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "log"
+						remaps = 
+						[
+							{
+								from = "tiles/cinderblock.vmat"
+								to = "tiles/logs.vmat"
+							},
+							{
+								from = "materials/default.vmat"
+								to = "tiles/logs.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "rough_wood"
+						remaps = 
+						[
+							{
+								from = "tiles/cinderblock.vmat"
+								to = "tiles/roughwood.vmat"
+							},
+							{
+								from = "materials/default.vmat"
+								to = "tiles/roughwood.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "orange_stucco"
+						remaps = 
+						[
+							{
+								from = "tiles/cinderblock.vmat"
+								to = "tiles/stecco.vmat"
+							},
+							{
+								from = "materials/default.vmat"
+								to = "tiles/stecco.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "white_stucco"
+						remaps = 
+						[
+							{
+								from = "tiles/cinderblock.vmat"
+								to = "tiles/stucco.vmat"
+							},
+							{
+								from = "materials/default.vmat"
+								to = "tiles/stucco.vmat"
+							},
+						]
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderMeshFile"
+						filename = "models/walls/hallways/straightwall_hallway.fbx"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"Plane",
+							]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

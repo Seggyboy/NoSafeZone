@@ -1,0 +1,678 @@
+[
+  {
+    "Name": "Windsor",
+    "Position": "1998.546,176.7273",
+    "Biome": "",
+    "Neighbors": [
+      1,
+      2,
+      3
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 0
+  },
+  {
+    "Name": "Canton",
+    "Position": "1913.455,232.3636",
+    "Biome": "",
+    "Neighbors": [
+      0,
+      2,
+      3
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 1
+  },
+  {
+    "Name": "Georgetown",
+    "Position": "1926.546,321.8182",
+    "Biome": "",
+    "Neighbors": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 2
+  },
+  {
+    "Name": "Union",
+    "Position": "1825.091,284.7273",
+    "Biome": "",
+    "Neighbors": [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 3
+  },
+  {
+    "Name": "Marion",
+    "Position": "1838.182,398.1818",
+    "Biome": "",
+    "Neighbors": [
+      5,
+      3,
+      2
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 4
+  },
+  {
+    "Name": "Franklin",
+    "Position": "1767.273,360",
+    "Biome": "",
+    "Neighbors": [
+      4,
+      3,
+      7,
+      6
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 5
+  },
+  {
+    "Name": "Ashland",
+    "Position": "1720.364,493.0909",
+    "Biome": "",
+    "Neighbors": [
+      7,
+      8,
+      5,
+      9
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 6
+  },
+  {
+    "Name": "Norwich",
+    "Position": "1672.364,408",
+    "Biome": "",
+    "Neighbors": [
+      5,
+      6,
+      8
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 7
+  },
+  {
+    "Name": "Riverside",
+    "Position": "1615.636,484.3636",
+    "Biome": "",
+    "Neighbors": [
+      6,
+      7,
+      9
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 8
+  },
+  {
+    "Name": "Leicester",
+    "Position": "1658.182,626.1818",
+    "Biome": "",
+    "Neighbors": [
+      8,
+      6,
+      11,
+      10
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 9
+  },
+  {
+    "Name": "Cumberland",
+    "Position": "1501.091,726.5455",
+    "Biome": "",
+    "Neighbors": [
+      11,
+      9,
+      14,
+      15
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 10
+  },
+  {
+    "Name": "Manchester",
+    "Position": "1494.546,592.3636",
+    "Biome": "",
+    "Neighbors": [
+      9,
+      10,
+      12
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 11
+  },
+  {
+    "Name": "Sutton",
+    "Position": "1437.818,490.9091",
+    "Biome": "",
+    "Neighbors": [
+      11,
+      13,
+      14
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 12
+  },
+  {
+    "Name": "Norwood",
+    "Position": "1282.909,498.5455",
+    "Biome": "",
+    "Neighbors": [
+      12,
+      18,
+      14,
+      17
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 13
+  },
+  {
+    "Name": "Hudson",
+    "Position": "1325.455,608.7273",
+    "Biome": "",
+    "Neighbors": [
+      10,
+      12,
+      13,
+      15
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 14
+  },
+  {
+    "Name": "Ashland",
+    "Position": "1303.636,809.4546",
+    "Biome": "",
+    "Neighbors": [
+      16,
+      14,
+      10
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 15
+  },
+  {
+    "Name": "Bristol",
+    "Position": "1166.182,682.9091",
+    "Biome": "",
+    "Neighbors": [
+      15,
+      17,
+      24,
+      26,
+      27
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 16
+  },
+  {
+    "Name": "Rochester",
+    "Position": "1140,557.4546",
+    "Biome": "",
+    "Neighbors": [
+      16,
+      24,
+      13
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 17
+  },
+  {
+    "Name": "Wayne",
+    "Position": "1229.455,406.9091",
+    "Biome": "",
+    "Neighbors": [
+      13,
+      22,
+      19,
+      20
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 18
+  },
+  {
+    "Name": "Milton",
+    "Position": "1291.636,309.8182",
+    "Biome": "",
+    "Neighbors": [
+      18,
+      20,
+      22
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 19
+  },
+  {
+    "Name": "Woodbury",
+    "Position": "1196.727,277.0909",
+    "Biome": "",
+    "Neighbors": [
+      19,
+      18,
+      22,
+      21
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 20
+  },
+  {
+    "Name": "Somerset",
+    "Position": "1029.818,276",
+    "Biome": "",
+    "Neighbors": [
+      33,
+      22,
+      20
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 21
+  },
+  {
+    "Name": "Plymouth",
+    "Position": "1120.364,387.2727",
+    "Biome": "",
+    "Neighbors": [
+      18,
+      19,
+      20,
+      21,
+      23
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 22
+  },
+  {
+    "Name": "Jefferson",
+    "Position": "989.4546,445.0909",
+    "Biome": "",
+    "Neighbors": [
+      22,
+      30,
+      24
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 23
+  },
+  {
+    "Name": "Windsor",
+    "Position": "1035.273,601.0909",
+    "Biome": "",
+    "Neighbors": [
+      16,
+      17,
+      23,
+      25,
+      26
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 24
+  },
+  {
+    "Name": "Highland",
+    "Position": "902.1818,641.4546",
+    "Biome": "",
+    "Neighbors": [
+      24,
+      30,
+      29,
+      28
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 25
+  },
+  {
+    "Name": "Milford",
+    "Position": "1052.727,804",
+    "Biome": "",
+    "Neighbors": [
+      27,
+      16,
+      24
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 26
+  },
+  {
+    "Name": "Andover",
+    "Position": "1002.545,915.2728",
+    "Biome": "",
+    "Neighbors": [
+      26,
+      28,
+      16
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 27
+  },
+  {
+    "Name": "Marion",
+    "Position": "822.5455,821.4546",
+    "Biome": "",
+    "Neighbors": [
+      27,
+      29,
+      25
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 28
+  },
+  {
+    "Name": "Cumberland",
+    "Position": "735.2728,693.8182",
+    "Biome": "",
+    "Neighbors": [
+      25,
+      28,
+      37
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 29
+  },
+  {
+    "Name": "Dover",
+    "Position": "854.1818,499.6364",
+    "Biome": "",
+    "Neighbors": [
+      23,
+      25,
+      31,
+      32
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 30
+  },
+  {
+    "Name": "Windsor",
+    "Position": "782.1818,435.2727",
+    "Biome": "",
+    "Neighbors": [
+      30,
+      32,
+      39
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 31
+  },
+  {
+    "Name": "Salisbury",
+    "Position": "862.9091,337.0909",
+    "Biome": "",
+    "Neighbors": [
+      31,
+      33,
+      30,
+      34
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 32
+  },
+  {
+    "Name": "Chesterfield",
+    "Position": "920.7273,235.6364",
+    "Biome": "",
+    "Neighbors": [
+      21,
+      32,
+      34
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 33
+  },
+  {
+    "Name": "Lincoln",
+    "Position": "727.6364,219.2727",
+    "Biome": "",
+    "Neighbors": [
+      33,
+      35,
+      32
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 34
+  },
+  {
+    "Name": "Kingston",
+    "Position": "630.5455,250.9091",
+    "Biome": "",
+    "Neighbors": [
+      34,
+      41,
+      42
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 35
+  },
+  {
+    "Name": "Milton",
+    "Position": "571.6364,438.5455",
+    "Biome": "",
+    "Neighbors": [
+      42,
+      39,
+      49
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 36
+  },
+  {
+    "Name": "Franklin",
+    "Position": "594.5455,757.0909",
+    "Biome": "",
+    "Neighbors": [
+      29,
+      48,
+      38
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 37
+  },
+  {
+    "Name": "Kingston",
+    "Position": "448.3636,641.4546",
+    "Biome": "",
+    "Neighbors": [
+      37,
+      49,
+      48,
+      47
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 38
+  },
+  {
+    "Name": "Andover",
+    "Position": "634.9091,554.1818",
+    "Biome": "",
+    "Neighbors": [
+      31,
+      36,
+      49
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 39
+  },
+  {
+    "Name": "Marion",
+    "Position": "411.2727,301.0909",
+    "Biome": "",
+    "Neighbors": [
+      42,
+      41,
+      45,
+      43,
+      44
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 40
+  },
+  {
+    "Name": "Jefferson",
+    "Position": "512.7273,228",
+    "Biome": "",
+    "Neighbors": [
+      35,
+      40,
+      45
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 41
+  },
+  {
+    "Name": "Union",
+    "Position": "507.2727,378.5455",
+    "Biome": "",
+    "Neighbors": [
+      35,
+      36,
+      40
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 42
+  },
+  {
+    "Name": "Dover",
+    "Position": "236.7273,368.7273",
+    "Biome": "",
+    "Neighbors": [
+      44,
+      40,
+      46,
+      47
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 43
+  },
+  {
+    "Name": "Ashland",
+    "Position": "302.1818,197.4545",
+    "Biome": "",
+    "Neighbors": [
+      43,
+      45,
+      40
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 44
+  },
+  {
+    "Name": "Richmond",
+    "Position": "402.5455,171.2727",
+    "Biome": "",
+    "Neighbors": [
+      40,
+      41,
+      44
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 45
+  },
+  {
+    "Name": "Newton",
+    "Position": "396,489.8182",
+    "Biome": "",
+    "Neighbors": [
+      43,
+      47,
+      49
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 46
+  },
+  {
+    "Name": "Sutton",
+    "Position": "284.7273,565.0909",
+    "Biome": "",
+    "Neighbors": [
+      46,
+      38,
+      43
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 47
+  },
+  {
+    "Name": "Chesterfield",
+    "Position": "409.0909,740.7273",
+    "Biome": "",
+    "Neighbors": [
+      37,
+      38,
+      49
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 48
+  },
+  {
+    "Name": "Franklin",
+    "Position": "502.9091,578.1818",
+    "Biome": "",
+    "Neighbors": [
+      36,
+      38,
+      39,
+      46,
+      48
+    ],
+    "Explored": false,
+    "IsOccupied": false,
+    "Index": 49
+  }
+]

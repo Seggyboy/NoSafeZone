@@ -1,0 +1,73 @@
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+@namespace Sandbox
+
+
+	<root>
+	<div class="popup-background @(ShouldShow ? "showing" : "")">
+			<div class="popup-title">Encounter...</div>
+			<div class="popup-description">
+				@(ShowConsequences && SelectedChoice != null ? SelectedChoice.Consequence.Text : Event.Description)
+			</div>
+			<div class="popup-choices">
+				@if (!ShowConsequences)
+				{
+					@foreach (var choice in Event.Choices)
+					{
+						<button @onclick="@(() => OnChoiceSelected(choice))">@choice.Text</button>
+					}
+				}
+				else
+				{
+				<button @onclick="@(() => ClosePanel())">@(SelectedChoice.Consequence.Response)</button>
+				}
+			</div>
+		</div>
+	</root>
+
+
+@code {
+	[Property] public StoryEvent Event { get; set; }
+	[Property] public StoryChoice SelectedChoice { get; set; }
+	[Property] public bool ShouldShow { get; set; } = false;
+	[Property] public bool ShowConsequences { get; set; } = false;
+
+	protected override void OnEnabled()
+	{
+		TravelerEvents.StoryStartedEvent += ReceiveEvent;
+	}
+
+	protected override void OnDisabled()
+	{
+		TravelerEvents.StoryStartedEvent -= ReceiveEvent;
+	}
+
+	public void ReceiveEvent(StoryEvent evt)
+	{
+		Log.Info($"UI Received story event: {evt.Name}");
+		Event = evt;
+		ShouldShow = true;
+		ShowConsequences = false;
+		SelectedChoice = null;
+	}
+
+	private void OnChoiceSelected(StoryChoice choice)
+	{
+		ShowConsequences = true;
+		SelectedChoice = choice;
+		TravelerEvents.RaiseChoiceSelectedEvent(choice);
+	}
+
+	private void ClosePanel()
+	{
+		ShowConsequences = false;
+		ShouldShow = false;
+		TravelerEvents.RaiseStoryEndedEvent(SelectedChoice);
+		Event = null;
+		SelectedChoice = null;
+		Log.Info("Event completed, closing panel.");
+	}
+
+	protected override int BuildHash() => System.HashCode.Combine(Event, ShouldShow, ShowConsequences, SelectedChoice, ShowConsequences);
+}

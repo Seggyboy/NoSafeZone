@@ -1,0 +1,210 @@
+@using Sandbox;
+@using Sandbox.UI;
+@inherits PanelComponent
+@namespace Sandbox
+
+
+@if (ShouldDrawHUD)
+{
+	<root>
+		<div class="lower-panel">
+
+			<div class="vehicle-display">
+				@foreach (var vehicle in VehicleTracker.Vehicles)
+				{
+					var vehicleComp = vehicle.Components.Get<Vehicle>();
+
+					<div class="vehicle">
+						<div class="health-bar">
+							<div class="health-fill" style="height:@($"{(vehicleComp.Health / vehicleComp.MaxHealth) * 100}%")"></div>
+						</div>
+						<span class="vehicle-name">@($"vic")</span>
+
+					</div>
+				}
+			</div>
+
+			<div class="squad-status-container">
+				<div class="squad-display">
+
+					@foreach (var squad in SoldierTracker.HQ.Squads)
+					{
+						<div class="squad">
+							<span class="squad-name">@($"Squad {SoldierTracker.HQ.Squads.IndexOf(squad) + 1}")</span>
+							<div class="health-bar">
+								<div class="health-fill" style="width:@($"{squad.GetAverageHealth()}%")"></div>
+							</div>
+						</div>
+					}
+
+				</div>
+			</div>
+
+
+
+			<div class="stats-display">
+				<div class="resource-display">
+					<span class="resource">FUEL CANS: @ResourceTracker.Fuel</span>
+					<span class="resource">SCRAP: @ResourceTracker.Scrap </span>
+					<span class="resource">MEDICINE: @ResourceTracker.Medicine </span>
+
+				</div>
+				<div class="distance-display">Distance to Destination: @((int)(Traveler.TargetMiles - Traveler.MilesTraveled)) </div>
+
+
+			</div>
+
+			<div class="actions-display">
+				@if(IsMoving)
+				{
+					<div class="action-button" onclick="@Stop">HALT</div>
+					<div class="action-button" onclick="@OpenMap">OPEN MAP </div>
+
+				}
+				else
+				{
+					<div class="action-button" onclick="@MoveOut">STEP OFF</div>
+					<div class="action-button" onclick="@OpenMap">OPEN MAP </div>
+					<div class="action-button"onclick="@PatrolBase">REST </div>
+				}
+
+
+
+
+
+
+			</div>
+
+
+
+
+
+		</div>
+
+
+
+		@if (DestinationNode != null)
+		{
+			<div class="miles-tracker-container">
+				<span class="destination-label">Destination: @(DestinationNode.Name)</span>
+			</div>
+		}
+
+
+
+
+	</root>
+
+}
+
+
+
+
+
+
+@code
+{
+
+	[Property] public bool ShouldDrawHUD { get; set; } = true;
+	[Property] public TravelerMap TravelerMap { get; set; } = null!;
+	[Property] public SoldierTracker SoldierTracker { get; set; } = null!;
+	[Property] public VehicleRenderer VehicleTracker { get; set; } = null!;
+	[Property] public ResourceTracker ResourceTracker { get; set; } = null!;	
+	[Property] public Traveler Traveler { get; set; } = null!;
+	[Property] public RegionNode DestinationNode => TravelerMap?.DestinationNode ?? null;
+	[Property] public int MilesTraveled => (int) (Traveler?.MilesTraveled ?? 0);
+	[Property] public int MilesToTravel => Traveler?.TargetMiles ?? 0;
+	[Property] public int MilesRemaining = 0;
+	[Property] public float Fuel => ResourceTracker?.Fuel ?? 0;
+	[Property] public float Ammo => ResourceTracker?.Ammo ?? 0;
+	[Property] public float Food => ResourceTracker?.Food ?? 0;
+	[Property] public float Medicine => ResourceTracker?.Medicine ?? 0;
+	[Property] public float Scrap => ResourceTracker?.Scrap ?? 0;
+	[Property] public bool IsMoving => Traveler?.Moving ?? false;
+
+	protected override void OnStart()
+	{
+
+		TravelerEvents.CloseMapEvent += Open;
+		SoldierTracker = Scene.Components.GetAll<SoldierTracker>().FirstOrDefault();
+		VehicleTracker = Scene.Components.GetAll<VehicleRenderer>().FirstOrDefault();
+	}
+
+	protected override void OnDestroy()
+	{
+		TravelerEvents.CloseMapEvent -= Open;
+
+	}
+
+	protected override void OnUpdate()
+	{
+		if (ResourceTracker == null)
+		{
+			ResourceTracker = Scene.Components.GetAll<ResourceTracker>().FirstOrDefault();
+		}
+		MilesRemaining = MilesToTravel - MilesTraveled;
+
+	}
+	// We'll do everything through events in here.
+	public void Stop()
+	{
+		TravelerEvents.RaiseStopMoveConvoyEvent();
+	}
+
+	public void Close()
+	{
+		PlayClickSound();
+		ShouldDrawHUD = false;
+	}
+
+	private void PlayClickSound()
+	{
+
+		Sound.Play("click_1");
+	}
+
+	public void Open()
+	{
+		PlayClickSound();
+		ShouldDrawHUD = true;
+	}	
+
+	public void OpenMap()
+	{
+		PlayClickSound();
+		TravelerEvents.RaiseOpenMapEvent();
+		Close();
+	}
+
+	public void MoveOut()
+	{
+		PlayClickSound();
+		TravelerEvents.RaiseStartMoveConvoyEvent();
+	}
+
+	public void PatrolBase()
+	{
+		PlayClickSound();
+		TravelerEvents.RaisePatrolBaseEvent();
+	}
+
+
+	protected override int BuildHash()
+	{
+
+
+		// Combine all squad average healths into one stable hash
+		int healthHash = 0;
+		foreach (var squad in SoldierTracker.HQ.Squads)
+		{
+			healthHash = System.HashCode.Combine(healthHash, squad.GetAverageHealth());
+		}
+
+		return System.HashCode.Combine(ShouldDrawHUD, DestinationNode, MilesRemaining, healthHash);
+	}
+	/// <summary>
+
+
+	
+	
+}

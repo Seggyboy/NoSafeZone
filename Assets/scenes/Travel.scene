@@ -1,0 +1,1424 @@
+{
+  "__guid": "b03c383a-0b6f-45b6-8e3a-e5d5b5bc0698",
+  "GameObjects": [
+    {
+      "__guid": "603a036d-316d-4679-81d8-fa4e233d94db",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Main Camera",
+      "Position": "-193,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.CameraComponent",
+          "__guid": "a8c62c4c-7390-4dc6-a78c-74ded15ca20c",
+          "__enabled": true,
+          "BackgroundColor": "1,1,1,1",
+          "ClearFlags": "All",
+          "EnablePostProcessing": true,
+          "FieldOfView": 60,
+          "FovAxis": "Horizontal",
+          "IsMainCamera": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Orthographic": true,
+          "OrthographicHeight": 3000,
+          "PostProcessAnchor": null,
+          "Priority": 1,
+          "RenderExcludeTags": "",
+          "RenderTags": "",
+          "RenderTexture": null,
+          "TargetEye": "None",
+          "Viewport": "0,0,1,1",
+          "ZFar": 10507,
+          "ZNear": 17
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "7cbf9275-6018-4cfc-a153-fe83c9ae08c2",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Background",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "BackgroundScrollerParallax",
+          "__guid": "c1168157-566c-45f6-92f8-a1f6417383c0",
+          "__enabled": true,
+          "Background": "sprites/parallax/mountains.sprite",
+          "BaseSpeed": 400,
+          "Camera": {
+            "_type": "gameobject",
+            "go": "603a036d-316d-4679-81d8-fa4e233d94db"
+          },
+          "Foreground": "sprites/parallax/road.sprite",
+          "Midground": "sprites/parallax/dirt.sprite",
+          "Moving": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ScrollDirection": -1,
+          "SpacingMultiplier": 0.93,
+          "TilesPerLayer": 3
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "d4f4fdf6-f905-4f8b-973c-c7eb68db0b8d",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "VehicleRenderer",
+      "Position": "-463.5354,-643.5047,411.5544",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "VehicleRenderer",
+          "__guid": "da59d0ba-0dba-463d-a067-2217a215d914",
+          "__enabled": true,
+          "Cam": {
+            "_type": "component",
+            "component_id": "a8c62c4c-7390-4dc6-a78c-74ded15ca20c",
+            "go": "603a036d-316d-4679-81d8-fa4e233d94db",
+            "component_type": "CameraComponent"
+          },
+          "HumveePrefab": {
+            "_type": "gameobject",
+            "prefab": "prefabs/vehicles/sprite_humvee.prefab"
+          },
+          "LMTVPrefab": {
+            "_type": "gameobject",
+            "prefab": "prefabs/vehicles/sprite_lmtv.prefab"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Spacing": 500,
+          "Vehicles": [],
+          "VehicleSize": "100,800",
+          "XOffset": 400,
+          "YOffset": -3200,
+          "ZOffset": -450
+        },
+        {
+          "__type": "VehicleAnimationController",
+          "__guid": "c3f16a2e-8cd9-4d03-9509-e64ce5839f9c",
+          "__enabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "VehicleRenderer": {
+            "_type": "component",
+            "component_id": "da59d0ba-0dba-463d-a067-2217a215d914",
+            "go": "d4f4fdf6-f905-4f8b-973c-c7eb68db0b8d",
+            "component_type": "VehicleRenderer"
+          },
+          "Vehicles": []
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "cd1bef91-e390-4c79-a688-ece124d273f6",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "EnvironmentalController",
+      "Position": "-463.5354,-643.5047,411.5544",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "af1fad8e-8f7f-448f-bf23-1c9d1c812294",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "2D Skybox",
+          "Position": "-65.86139,59.72479,-9.858459",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "skybox",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.SkyBox2D",
+              "__guid": "5c60c9f4-1580-40c2-a9ae-d87289454602",
+              "__enabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "SkyIndirectLighting": true,
+              "SkyMaterial": "materials/skybox/skybox_day_01.vmat",
+              "Tint": "1,1,1,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "7ae61829-fa13-4d18-87ab-ea4469418a7e",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "Directional Light",
+          "Position": "463.5354,561.2048,-211.5544",
+          "Rotation": "-0.2459842,0.5938582,0.2931525,0.7077327",
+          "Scale": "1,1,1",
+          "Tags": "light_directional,light",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.DirectionalLight",
+              "__guid": "2611f190-fa37-4819-84a0-76d62866c1c5",
+              "__enabled": true,
+              "FogMode": "Enabled",
+              "FogStrength": 1,
+              "LightColor": "0.90847,0.91628,0.8694,1",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Shadows": true,
+              "SkyColor": "0,0,0,0"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "182cb4e3-e66b-43a5-81cd-f919cbbdb642",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "WeatherDirector",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "WeatherDirector",
+              "__guid": "12dad0ec-2be7-4f32-9b41-0dc17236d6d9",
+              "__enabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "cb0221b0-af88-4e6a-8c95-180dd9913811",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Traveler",
+      "Position": "37.80362,-75.86349,170.6133",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Traveler",
+          "__guid": "907572af-f119-4f63-8c5d-768cc38b761e",
+          "__enabled": true,
+          "BackgroundScroller": {
+            "_type": "component",
+            "component_id": "c1168157-566c-45f6-92f8-a1f6417383c0",
+            "go": "7cbf9275-6018-4cfc-a153-fe83c9ae08c2",
+            "component_type": "BackgroundScrollerParallax"
+          },
+          "Camera": {
+            "_type": "component",
+            "component_id": "a8c62c4c-7390-4dc6-a78c-74ded15ca20c",
+            "go": "603a036d-316d-4679-81d8-fa4e233d94db",
+            "component_type": "CameraComponent"
+          },
+          "ConvoySpeed": 70,
+          "CurrentHour": 6,
+          "Locked": false,
+          "MilesThisHour": 0,
+          "MilesTraveled": 0,
+          "Moving": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ResourceSimulator": null,
+          "ResourceTracker": null,
+          "SimulatedHourProgress": 0,
+          "SpeedMph": 0,
+          "TargetMiles": 1000,
+          "TotalMilesTraveled": 0,
+          "VehicleRenderer": {
+            "_type": "component",
+            "component_id": "da59d0ba-0dba-463d-a067-2217a215d914",
+            "go": "d4f4fdf6-f905-4f8b-973c-c7eb68db0b8d",
+            "component_type": "VehicleRenderer"
+          }
+        },
+        {
+          "__type": "TravelerMap",
+          "__guid": "aa673cb0-f7af-4faa-ae8a-8a664b23fc5a",
+          "__enabled": true,
+          "CurrentNode": {
+            "Name": "Union",
+            "Position": "1903.626,270.5047",
+            "Biome": "",
+            "Neighbors": [
+              5,
+              4,
+              6
+            ],
+            "Explored": false,
+            "IsOccupied": false,
+            "Index": -1
+          },
+          "DestinationNode": {
+            "Name": null,
+            "Position": "0,0",
+            "Biome": "",
+            "Neighbors": [],
+            "Explored": false,
+            "IsOccupied": false,
+            "Index": -1
+          },
+          "DestinationNodes": [
+            {
+              "Name": "Ashland",
+              "Position": "1730.019,290.6916",
+              "Biome": "",
+              "Neighbors": [
+                0,
+                1,
+                5,
+                9
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 5
+            },
+            {
+              "Name": "Cambridge",
+              "Position": "1905.645,288.6729",
+              "Biome": "",
+              "Neighbors": [
+                0,
+                4,
+                6
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 4
+            },
+            {
+              "Name": "Madison",
+              "Position": "1768.374,456.2243",
+              "Biome": "",
+              "Neighbors": [
+                1,
+                3,
+                4
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 6
+            }
+          ],
+          "Locked": false,
+          "Nodes": [
+            {
+              "Name": "Union",
+              "Position": "1903.626,270.5047",
+              "Biome": "",
+              "Neighbors": [
+                5,
+                4,
+                6
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": -1
+            },
+            {
+              "Name": "Arlington",
+              "Position": "1677.533,377.4953",
+              "Biome": "",
+              "Neighbors": [
+                6,
+                7,
+                4,
+                3,
+                9
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 0
+            },
+            {
+              "Name": "Centerville",
+              "Position": "1536.224,565.2336",
+              "Biome": "",
+              "Neighbors": [
+                8,
+                22,
+                24
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 1
+            },
+            {
+              "Name": "Greenville",
+              "Position": "1764.336,575.3271",
+              "Biome": "",
+              "Neighbors": [
+                7,
+                1,
+                4
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 2
+            },
+            {
+              "Name": "Jefferson",
+              "Position": "1822.878,363.3645",
+              "Biome": "",
+              "Neighbors": [
+                0,
+                1,
+                3,
+                5,
+                7
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 3
+            },
+            {
+              "Name": "Cambridge",
+              "Position": "1905.645,288.6729",
+              "Biome": "",
+              "Neighbors": [
+                0,
+                4,
+                6
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 4
+            },
+            {
+              "Name": "Ashland",
+              "Position": "1730.019,290.6916",
+              "Biome": "",
+              "Neighbors": [
+                0,
+                1,
+                5,
+                9
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 5
+            },
+            {
+              "Name": "Madison",
+              "Position": "1768.374,456.2243",
+              "Biome": "",
+              "Neighbors": [
+                1,
+                3,
+                4
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 6
+            },
+            {
+              "Name": "Riverside",
+              "Position": "1447.402,458.243",
+              "Biome": "",
+              "Neighbors": [
+                2,
+                22,
+                23
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 7
+            },
+            {
+              "Name": "Arlington",
+              "Position": "1606.878,123.1402",
+              "Biome": "",
+              "Neighbors": [
+                6,
+                13,
+                1
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 8
+            },
+            {
+              "Name": "Newton",
+              "Position": "1229.383,139.2897",
+              "Biome": "",
+              "Neighbors": [
+                36,
+                13,
+                35
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 9
+            },
+            {
+              "Name": "Highland",
+              "Position": "1037.607,415.8505",
+              "Biome": "",
+              "Neighbors": [
+                18,
+                28,
+                27,
+                26
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 10
+            },
+            {
+              "Name": "Wayne",
+              "Position": "1259.664,341.1589",
+              "Biome": "",
+              "Neighbors": [
+                15,
+                36,
+                19
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 11
+            },
+            {
+              "Name": "Weymouth",
+              "Position": "1358.579,141.3084",
+              "Biome": "",
+              "Neighbors": [
+                9,
+                10,
+                36
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 12
+            },
+            {
+              "Name": "Marion",
+              "Position": "940.7103,161.4953",
+              "Biome": "",
+              "Neighbors": [
+                38,
+                37,
+                39
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 13
+            },
+            {
+              "Name": "Lebanon",
+              "Position": "1150.654,335.1028",
+              "Biome": "",
+              "Neighbors": [
+                12,
+                35,
+                28
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 14
+            },
+            {
+              "Name": "Essex",
+              "Position": "1221.308,551.1028",
+              "Biome": "",
+              "Neighbors": [
+                19,
+                23,
+                18,
+                34
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 15
+            },
+            {
+              "Name": "Chesterfield",
+              "Position": "975.028,666.1682",
+              "Biome": "",
+              "Neighbors": [
+                32,
+                31,
+                33,
+                20,
+                30
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 16
+            },
+            {
+              "Name": "Georgetown",
+              "Position": "1106.243,464.299",
+              "Biome": "",
+              "Neighbors": [
+                11,
+                16,
+                27
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 17
+            },
+            {
+              "Name": "Essex",
+              "Position": "1243.514,480.4486",
+              "Biome": "",
+              "Neighbors": [
+                12,
+                16,
+                23
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 18
+            },
+            {
+              "Name": "Clay",
+              "Position": "1092.112,645.9813",
+              "Biome": "",
+              "Neighbors": [
+                32,
+                17,
+                31,
+                34
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 19
+            },
+            {
+              "Name": "Plymouth",
+              "Position": "1334.355,674.243",
+              "Biome": "",
+              "Neighbors": [
+                22,
+                23,
+                34,
+                24
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 20
+            },
+            {
+              "Name": "Florence",
+              "Position": "1394.916,583.4019",
+              "Biome": "",
+              "Neighbors": [
+                2,
+                8,
+                21,
+                24
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 21
+            },
+            {
+              "Name": "Franklin",
+              "Position": "1316.187,545.0467",
+              "Biome": "",
+              "Neighbors": [
+                8,
+                16,
+                19,
+                21
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 22
+            },
+            {
+              "Name": "Highland",
+              "Position": "1497.869,722.6916",
+              "Biome": "",
+              "Neighbors": [
+                2,
+                21,
+                22
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 23
+            },
+            {
+              "Name": "Georgetown",
+              "Position": "752.9719,522.8411",
+              "Biome": "",
+              "Neighbors": [
+                29,
+                30,
+                33
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 24
+            },
+            {
+              "Name": "Lincoln",
+              "Position": "910.4299,375.4766",
+              "Biome": "",
+              "Neighbors": [
+                38,
+                28,
+                11,
+                39
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 25
+            },
+            {
+              "Name": "Centerville",
+              "Position": "1021.458,538.9907",
+              "Biome": "",
+              "Neighbors": [
+                11,
+                18,
+                32
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 26
+            },
+            {
+              "Name": "Kingston",
+              "Position": "1029.533,318.9533",
+              "Biome": "",
+              "Neighbors": [
+                11,
+                15,
+                26,
+                37
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 27
+            },
+            {
+              "Name": "Highland",
+              "Position": "841.7944,526.8785",
+              "Biome": "",
+              "Neighbors": [
+                25,
+                33,
+                30
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 28
+            },
+            {
+              "Name": "Wayne",
+              "Position": "831.7009,684.3364",
+              "Biome": "",
+              "Neighbors": [
+                25,
+                29,
+                17
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 29
+            },
+            {
+              "Name": "Clay",
+              "Position": "1035.589,754.9907",
+              "Biome": "",
+              "Neighbors": [
+                17,
+                20,
+                32
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 30
+            },
+            {
+              "Name": "Franklin",
+              "Position": "1015.402,587.4392",
+              "Biome": "",
+              "Neighbors": [
+                17,
+                20,
+                27,
+                31
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 31
+            },
+            {
+              "Name": "Concord",
+              "Position": "930.6168,557.1589",
+              "Biome": "",
+              "Neighbors": [
+                17,
+                25,
+                29
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 32
+            },
+            {
+              "Name": "Marion",
+              "Position": "1203.14,706.5421",
+              "Biome": "",
+              "Neighbors": [
+                21,
+                20,
+                16
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 33
+            },
+            {
+              "Name": "Lebanon",
+              "Position": "1144.598,260.4112",
+              "Biome": "",
+              "Neighbors": [
+                10,
+                15,
+                36
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 34
+            },
+            {
+              "Name": "Clay",
+              "Position": "1223.327,234.1682",
+              "Biome": "",
+              "Neighbors": [
+                10,
+                12,
+                13,
+                35
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 35
+            },
+            {
+              "Name": "Greenville",
+              "Position": "1037.607,207.9252",
+              "Biome": "",
+              "Neighbors": [
+                14,
+                38,
+                28
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 36
+            },
+            {
+              "Name": "Wayne",
+              "Position": "950.8037,266.4673",
+              "Biome": "",
+              "Neighbors": [
+                14,
+                26,
+                37,
+                39
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 37
+            },
+            {
+              "Name": "Middlesex",
+              "Position": "795.3644,250.3177",
+              "Biome": "",
+              "Neighbors": [
+                14,
+                38,
+                26
+              ],
+              "Explored": false,
+              "IsOccupied": false,
+              "Index": 38
+            }
+          ],
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "targetMiles": 1000,
+          "Traveler": null
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "1a14d768-63e1-4283-a196-aa2c0bc6446a",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Main UI",
+      "Position": "-72.1828,440.1742,16.70315",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ScreenPanel",
+          "__guid": "27235ce7-bcbd-4778-9b50-6f2dd7801b6f",
+          "__enabled": true,
+          "AutoScreenScale": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Opacity": 1,
+          "Scale": 1,
+          "ScaleStrategy": "ConsistentHeight",
+          "TargetCamera": {
+            "_type": "component",
+            "component_id": "a8c62c4c-7390-4dc6-a78c-74ded15ca20c",
+            "go": "603a036d-316d-4679-81d8-fa4e233d94db",
+            "component_type": "CameraComponent"
+          },
+          "ZIndex": 100
+        },
+        {
+          "__type": "Sandbox.MapUI",
+          "__guid": "89ea8c88-b41e-432e-9181-6625f0d3419d",
+          "__enabled": true,
+          "CurrentNode": {
+            "Name": "Union",
+            "Position": "1903.626,270.5047",
+            "Biome": "",
+            "Neighbors": [
+              5,
+              4,
+              6
+            ],
+            "Explored": false,
+            "IsOccupied": false,
+            "Index": -1
+          },
+          "InHandler": {
+            "_type": "component",
+            "component_id": "db6c3bb8-91bc-49a7-927e-a23d1a81c171",
+            "go": "1a14d768-63e1-4283-a196-aa2c0bc6446a",
+            "component_type": "UIinputHandeler"
+          },
+          "Map": {
+            "_type": "component",
+            "component_id": "aa673cb0-f7af-4faa-ae8a-8a664b23fc5a",
+            "go": "cb0221b0-af88-4e6a-8c95-180dd9913811",
+            "component_type": "TravelerMap"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SelectedNode": {
+            "Name": null,
+            "Position": "0,0",
+            "Biome": "",
+            "Neighbors": [],
+            "Explored": false,
+            "IsOccupied": false,
+            "Index": -1
+          },
+          "ShouldDrawMap": true
+        },
+        {
+          "__type": "UIinputHandeler",
+          "__guid": "db6c3bb8-91bc-49a7-927e-a23d1a81c171",
+          "__enabled": true,
+          "mapUI": {
+            "_type": "component",
+            "component_id": "89ea8c88-b41e-432e-9181-6625f0d3419d",
+            "go": "1a14d768-63e1-4283-a196-aa2c0bc6446a",
+            "component_type": "MapUI"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "PanOffset": "0,0",
+          "Zoom": 1
+        },
+        {
+          "__type": "Sandbox.MainUI",
+          "__guid": "a916e854-de3d-4598-abe9-25d2ee609fe3",
+          "__enabled": true,
+          "Ammo": 0,
+          "DestinationNode": {
+            "Name": null,
+            "Position": "0,0",
+            "Biome": "",
+            "Neighbors": [],
+            "Explored": false,
+            "IsOccupied": false,
+            "Index": -1
+          },
+          "Food": 0,
+          "Fuel": 0,
+          "IsMoving": false,
+          "Medicine": 0,
+          "MilesRemaining": 0,
+          "MilesToTravel": 1000,
+          "MilesTraveled": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ResourceTracker": null,
+          "Scrap": 0,
+          "ShouldDrawHUD": true,
+          "Traveler": {
+            "_type": "component",
+            "component_id": "907572af-f119-4f63-8c5d-768cc38b761e",
+            "go": "cb0221b0-af88-4e6a-8c95-180dd9913811",
+            "component_type": "Traveler"
+          },
+          "TravelerMap": {
+            "_type": "component",
+            "component_id": "aa673cb0-f7af-4faa-ae8a-8a664b23fc5a",
+            "go": "cb0221b0-af88-4e6a-8c95-180dd9913811",
+            "component_type": "TravelerMap"
+          }
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "EventDirector",
+      "Position": "-4.495697,-37.55022,99.55121",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "StoryFilter",
+          "__guid": "82770a17-1411-4d15-9e40-330721f30863",
+          "__enabled": true,
+          "AllEvents": null,
+          "Blackboard": {
+            "_type": "component",
+            "component_id": "d7ee6603-3258-4144-a534-47004eb8dd12",
+            "go": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+            "component_type": "Blackboard"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null
+        },
+        {
+          "__type": "Storyteller",
+          "__guid": "8f91a720-c0bc-4000-8196-1ec2e5d7f7ed",
+          "__enabled": true,
+          "Blackboard": {
+            "_type": "component",
+            "component_id": "d7ee6603-3258-4144-a534-47004eb8dd12",
+            "go": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+            "component_type": "Blackboard"
+          },
+          "CommandProcessor": {
+            "_type": "component",
+            "component_id": "66a4cc6e-088b-4ce9-9d4b-27da51875cb0",
+            "go": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+            "component_type": "CommandProcessor"
+          },
+          "EventScheduler": {
+            "_type": "component",
+            "component_id": "6cb610f9-355a-4f31-a283-51c4e414dc84",
+            "go": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+            "component_type": "EventScheduler"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "StoryFilter": {
+            "_type": "component",
+            "component_id": "82770a17-1411-4d15-9e40-330721f30863",
+            "go": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+            "component_type": "StoryFilter"
+          }
+        },
+        {
+          "__type": "EventScheduler",
+          "__guid": "6cb610f9-355a-4f31-a283-51c4e414dc84",
+          "__enabled": true,
+          "BaseEventInterval": 60,
+          "Blackboard": {
+            "_type": "component",
+            "component_id": "d7ee6603-3258-4144-a534-47004eb8dd12",
+            "go": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+            "component_type": "Blackboard"
+          },
+          "EventInterval": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "StoryFilter": {
+            "_type": "component",
+            "component_id": "82770a17-1411-4d15-9e40-330721f30863",
+            "go": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+            "component_type": "StoryFilter"
+          },
+          "Storyteller": {
+            "_type": "component",
+            "component_id": "8f91a720-c0bc-4000-8196-1ec2e5d7f7ed",
+            "go": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+            "component_type": "Storyteller"
+          },
+          "timeSinceLastEvent": 0
+        },
+        {
+          "__type": "CommandProcessor",
+          "__guid": "66a4cc6e-088b-4ce9-9d4b-27da51875cb0",
+          "__enabled": true,
+          "Blackboard": {
+            "_type": "component",
+            "component_id": "d7ee6603-3258-4144-a534-47004eb8dd12",
+            "go": "b01b6f51-ebcd-4a51-a05f-4fa3da1ae6cb",
+            "component_type": "Blackboard"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ResourceTracker": null
+        },
+        {
+          "__type": "Blackboard",
+          "__guid": "d7ee6603-3258-4144-a534-47004eb8dd12",
+          "__enabled": true,
+          "AllEvents": null,
+          "Init": null,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ResourceSimulator": null,
+          "ResourceTracker": null,
+          "Traveler": {
+            "_type": "component",
+            "component_id": "907572af-f119-4f63-8c5d-768cc38b761e",
+            "go": "cb0221b0-af88-4e6a-8c95-180dd9913811",
+            "component_type": "Traveler"
+          },
+          "TravelerMap": {
+            "_type": "component",
+            "component_id": "aa673cb0-f7af-4faa-ae8a-8a664b23fc5a",
+            "go": "cb0221b0-af88-4e6a-8c95-180dd9913811",
+            "component_type": "TravelerMap"
+          },
+          "VehicleTracker": {
+            "_type": "component",
+            "component_id": "da59d0ba-0dba-463d-a067-2217a215d914",
+            "go": "d4f4fdf6-f905-4f8b-973c-c7eb68db0b8d",
+            "component_type": "VehicleRenderer"
+          },
+          "WeatherDirector": {
+            "_type": "component",
+            "component_id": "12dad0ec-2be7-4f32-9b41-0dc17236d6d9",
+            "go": "182cb4e3-e66b-43a5-81cd-f919cbbdb642",
+            "component_type": "WeatherDirector"
+          }
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "b8124f4d-b013-4985-a2f3-463390186627",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "StoryUI",
+      "Position": "-415.9321,240.8866,181.1302",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.StoryUI",
+          "__guid": "511c9429-c042-4a89-b8b3-5633e7811101",
+          "__enabled": true,
+          "Event": {
+            "Name": null,
+            "Trigger": null,
+            "Description": null,
+            "Choices": [],
+            "Tags": []
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SelectedChoice": {},
+          "ShouldShow": false,
+          "ShowConsequences": false
+        },
+        {
+          "__type": "Sandbox.ScreenPanel",
+          "__guid": "514758f7-a0de-4600-869b-3feb034171be",
+          "__enabled": true,
+          "AutoScreenScale": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Opacity": 1,
+          "Scale": 1,
+          "ScaleStrategy": "ConsistentHeight",
+          "TargetCamera": {
+            "_type": "component",
+            "component_id": "a8c62c4c-7390-4dc6-a78c-74ded15ca20c",
+            "go": "603a036d-316d-4679-81d8-fa4e233d94db",
+            "component_type": "CameraComponent"
+          },
+          "ZIndex": 120
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "01d65f1f-c8a0-413f-b7e1-cc3f0e3444f3",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "RestMenu",
+      "Position": "0,0,100",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RestMenu",
+          "__guid": "b36a67e2-70ce-4683-abeb-3062ffc060a7",
+          "__enabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ResourceSimulator": null,
+          "ResourceTracker": null,
+          "SoldierTracker": null,
+          "VehicleRenderer": null
+        },
+        {
+          "__type": "Sandbox.RestMenuUI",
+          "__guid": "291814e1-3a68-48a6-a60c-fe017a87b76f",
+          "__enabled": true,
+          "GameManager": null,
+          "HudPanel": {
+            "_type": "component",
+            "component_id": "95f2e63e-e27c-4a36-8407-2275bf7d7a3a",
+            "go": "01d65f1f-c8a0-413f-b7e1-cc3f0e3444f3",
+            "component_type": "ScreenPanel"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ResourceSimulator": null,
+          "ResourceTracker": null,
+          "RestMenu": {
+            "_type": "component",
+            "component_id": "b36a67e2-70ce-4683-abeb-3062ffc060a7",
+            "go": "01d65f1f-c8a0-413f-b7e1-cc3f0e3444f3",
+            "component_type": "RestMenu"
+          },
+          "SoldierTracker": null,
+          "Traveler": null
+        },
+        {
+          "__type": "Sandbox.ScreenPanel",
+          "__guid": "95f2e63e-e27c-4a36-8407-2275bf7d7a3a",
+          "__enabled": false,
+          "AutoScreenScale": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Opacity": 1,
+          "Scale": 1,
+          "ScaleStrategy": "ConsistentHeight",
+          "TargetCamera": {
+            "_type": "component",
+            "component_id": "a8c62c4c-7390-4dc6-a78c-74ded15ca20c",
+            "go": "603a036d-316d-4679-81d8-fa4e233d94db",
+            "component_type": "CameraComponent"
+          },
+          "ZIndex": 105
+        }
+      ],
+      "Children": []
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {},
+    "NavMesh": {
+      "Enabled": false,
+      "IncludeStaticBodies": true,
+      "IncludeKeyframedBodies": true,
+      "EditorAutoUpdate": true,
+      "AgentHeight": 64,
+      "AgentRadius": 16,
+      "AgentStepSize": 18,
+      "AgentMaxSlope": 40,
+      "ExcludedBodies": "",
+      "IncludedBodies": ""
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": null,
+  "Description": null,
+  "__references": [],
+  "__version": 3
+}

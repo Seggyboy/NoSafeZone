@@ -1,0 +1,217 @@
+﻿LoadoutUI {
+	display: flex;
+	width: 100%;
+	height: 100%;
+	background-image: url("ui/loadout/armory.png"); /* path relative to the public folder or game UI */
+	background-size: cover; /* or 'contain' or 'auto' */
+	background-position: center;
+	font-family: 'OCR A';
+	pointer-events: all;
+
+
+
+
+	.loadout-wrapper {
+		display: flex;
+		width: 100vw;
+		height: 100vh;
+	}
+
+
+	.loadout-container {
+		flex-direction: column;
+		width: 60%;
+		position: relative;
+		align-items: center;
+		background-color: rgba(44, 44, 44, 0.85); /* was linear-gradient */
+		overflow: scroll;
+		border: 1px solid #444;
+		gap: 10px;
+		display: flex;
+		flex-direction: column;
+		min-height: 0; /* critical when nesting scroll areas */
+	}
+
+	.loadout-resources-container {
+		display: flex;
+		position: relative;
+		flex-direction: column;
+		align-items: center;
+		justify-content: flex-start;
+		height: 30%;
+		background-color: rgba(44, 44, 44, 0.85);
+		border: 1px solid #444;
+	}
+
+	.loadout-selection-container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		background-color: rgba(44,44,44,.85);
+		border: 1px solid #444;
+		flex: 1 1 auto; /* fill remaining column height */
+		min-height: 0; /* allow internal overflow */
+		overflow: scroll; /* scroll when needed */
+	}
+
+
+
+	.loadout-title {
+		align-self: stretch; /* Optional: full width */
+		justify-content: flex-start;
+		text-align: center; /* Center the text */
+		margin: 0; /* Remove external spacing */
+		padding: 0.75rem 1.5rem;
+		border: 1px solid #666;
+		background-color: #1e1e1e;
+		color: #f8f8f8;
+		font-size: 40px;
+		text-shadow: 2px 2px 3px black;
+	}
+
+	.squad-container {
+		margin: 1.5rem 0;
+		padding: 1rem;
+		border: 1px solid #444;
+		border-radius: 6px;
+		background-color: #2b2b2b;
+		width: 98%;
+		min-height: 22%;
+		display: flex; /* activate flexbox */
+		flex-wrap: wrap; /* allow wrapping */
+		gap: 0.5rem 1rem; /* spacing between units */
+		align-items: flex-start;
+		gap: 0.5rem 1rem;
+	}
+
+
+	.leader-container {
+		margin: 1.5rem 0;
+		padding: 1rem;
+		border: 1px solid #444;
+		border-radius: 6px;
+		background-color: #2b2b2b;
+		width: 98%;
+		min-height: 15%;
+		display: flex; /* activate flexbox */
+		flex-wrap: wrap; /* allow wrapping */
+		gap: 0.5rem 1rem; /* spacing between units */
+		align-items: flex-start;
+		gap: 0.5rem 1rem;
+	}
+
+	.squad-title {
+		font-size: 30px;
+		color: #eee;
+		margin-bottom: 0.5rem;
+		border-bottom: 1px solid #666;
+		padding-bottom: 0.25rem;
+		text-shadow: 1px 1px 2px black;
+	}
+
+	.soldier-card {
+		display: flex;
+		align-items: center;
+		gap: 0.2rem; /* Adds spacing between name and role */
+		padding: 0.5rem 0.5rem 0.5rem 0;
+		border: 1px solid #555;
+		transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+		border-radius: 4px;
+		background-color: #1a1a1a;
+		color: #f0f0f0;
+		pointer-events: all;
+		font-size: 20px;
+		flex: 0 1 220px;
+		min-height: 30%;
+		max-height: 30%;
+
+
+
+
+		&:hover {
+			background-color: #2e8b57;
+			color: #fff;
+			transform: translateY(-1px);
+			box-shadow: 0 4px 12px rgba(46, 139, 87, 0.4);
+		}
+	}
+
+
+
+
+	.soldier-card.hq {
+		background-color: #3a3a3a;
+	}
+
+	.soldier-name {
+		font-weight: bold;
+	}
+
+	.soldier-role {
+		font-weight: bold;
+		color: #aaa;
+	}
+
+	@keyframes pulse {
+		0% {
+			box-shadow: 0 0 0 0 rgba(46, 139, 87, 0.7);
+		}
+
+		70% {
+			box-shadow: 0 0 0 10px rgba(46, 139, 87, 0);
+		}
+
+		100% {
+			box-shadow: 0 0 0 0 rgba(46, 139, 87, 0);
+		}
+	}
+
+
+	.loadout-step-off {
+		display: flex;
+		font-size: 30px;
+		font-weight: bold;
+		align-items: center;
+		justify-content: center;
+		width: 25%;
+		height: 10%;
+		padding: 0.5rem 1rem;
+		border: 1px solid #555;
+		transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+		border-radius: 4px;
+		background-color: #2e8b57;
+		color: #f0f0f0;
+		pointer-events: all;
+		margin-top: 20px;
+		animation: pulse 2s infinite;
+
+
+
+		&:hover {
+			background-color: rgb(27, 73, 47, 1) transform: translateY(-1px);
+			box-shadow: 0 4px 12px rgba(46, 139, 87, 0.4);
+		}
+	}
+
+
+
+	.loadout-right-column {
+		display: flex;
+		flex-direction: column;
+		width: 40vw;
+		height: 100vh;
+		min-height: 0; /* critical when nesting scroll areas */
+	}
+
+	.loadout-selection-title {
+		align-self: stretch;
+		text-align: center;
+		margin: 0;
+		padding: 0.75rem 1.5rem;
+		border: 1px solid #666;
+		background-color: #1e1e1e;
+		color: #f8f8f8;
+		font-size: 40px;
+		text-shadow: 2px 2px 3px black;
+	}
+}

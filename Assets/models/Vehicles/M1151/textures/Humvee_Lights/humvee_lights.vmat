@@ -1,0 +1,11 @@
+
+Layer0
+{
+	shader "shaders/complex.shader_c"
+
+	TextureColor "models/vehicles/m1151/textures/humvee_lights/humvee_lights_albedo.png"
+	TextureAmbientOcclusion "models/vehicles/m1151/textures/humvee_lights/humvee_lights_ao.png"
+	TextureNormal "models/vehicles/m1151/textures/humvee_lights/humvee_lights_normal.png"
+	TextureRoughness "models/vehicles/m1151/textures/humvee_lights/humvee_lights_roughness.png"
+
+}

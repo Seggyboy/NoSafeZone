@@ -1,0 +1,21 @@
+{
+  "publish": {
+    "Enabled": true,
+    "ProjectConfig": {
+      "Title": "Moveresponses Sam",
+      "Type": "sound",
+      "Org": "local",
+      "Ident": "moveresponsessam",
+      "Schema": 0,
+      "IncludeSourceFiles": true,
+      "Resources": null,
+      "PackageReferences": null,
+      "EditorReferences": null,
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "Metadata": {
+        "SingleAssetSource": "sound/characters/sam/radio/moveresponses_sam.sound"
+      }
+    }
+  }
+}

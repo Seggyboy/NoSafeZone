@@ -1,0 +1,30 @@
+{
+  "ResourceVersion": 1,
+  "Animations": [
+    {
+      "FrameRate": 15,
+      "Origin": "0.5,0.5",
+      "Looping": false,
+      "LoopModeVal": 1,
+      "Name": "default",
+      "Frames": [
+        {
+          "Texture": {
+            "$compiler": "texture",
+            "$source": "imagefile",
+            "data": {
+              "FilePath": "ui/traveler/main/fuelicon.png"
+            },
+            "compiled": null
+          }
+        }
+      ],
+      "Attachments": [],
+      "LoopStart": null,
+      "LoopEnd": null,
+      "LoopMode": "None"
+    }
+  ],
+  "__references": [],
+  "__version": 1
+}

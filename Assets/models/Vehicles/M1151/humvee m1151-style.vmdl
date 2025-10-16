@@ -1,0 +1,174 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc29:version{3cec427c-1b0e-4d48-a90a-0436f33a6041} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "MaterialGroupList"
+				children = 
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps = 
+						[
+							{
+								from = "humvee_lights.vmat"
+								to = "models/vehicles/m1151/textures/humvee_lights/humvee_lights.vmat"
+							},
+							{
+								from = "humvee_tires.vmat"
+								to = "models/vehicles/m1151/textures/wheel/humvee_wheel.vmat"
+							},
+							{
+								from = "texture_humvee.vmat"
+								to = "models/vehicles/m1151/textures/humvee/humvee.vmat"
+							},
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderMeshFile"
+						filename = "models/vehicles/m1151/humvee m1151-style.fbx"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"Stationary_assembly",
+								"Rotary_assembly_",
+								"Plug_",
+								"side_walls",
+								"front_wall",
+								"Piston_piece2_",
+								"Piston_piece1_",
+								"Mounting_piece_",
+								"Mount2_",
+								"Mount1_",
+								"Main_frame_",
+								"Cylinder_001",
+								"Cube_015",
+								"Main_body_",
+								"Cube_014",
+								"Cube_013",
+								"Cube_012",
+								"Frame_peice1_",
+								"Ejector_",
+								"Case_",
+								"Camera_small_",
+								"Camera_big_",
+								"Bracket2_",
+								"Bracket1_",
+								"Belt_reciever_",
+								"Base_frame_",
+								"Barrels_",
+								"Assembly_piece4_",
+								"Assembly_piece3_",
+								"Assembly_piece2_",
+								"Assembly_piece1_",
+								"headlights",
+								"windows_wall",
+								"windows_humvee",
+								"tire_frontL",
+								"rim_frontL",
+								"tire_rearL",
+								"rim_rearL",
+								"tire_frontR",
+								"rim_frontR",
+								"tire_rearR",
+								"rim_rearR",
+								"roof",
+								"Humvee",
+							]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsHullFile"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						recenter_on_parent_bone = false
+						offset_origin = [ 0.0, 0.0, 0.0 ]
+						offset_angles = [ 0.0, 0.0, 0.0 ]
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						filename = "models/Vehicles/M1151/Humvee M1151-style.fbx"
+						import_scale = 1.0
+						faceMergeAngle = 10.0
+						maxHullVertices = 0
+						import_mode = "SingleHull"
+						optimization_algorithm = "QEM"
+						import_filter = 
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "BodyGroupList"
+				children = 
+				[
+					{
+						_class = "BodyGroup"
+						name = "NoTurret"
+						children = 
+						[
+							{
+								_class = "BodyGroupChoice"
+								meshes = 
+								[
+									"unnamed_1",
+								]
+							},
+						]
+						hidden_in_tools = false
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children = 
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = "undefined"
+						mass_override = 4000.0
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

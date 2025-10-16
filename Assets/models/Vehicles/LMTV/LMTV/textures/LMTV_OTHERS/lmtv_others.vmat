@@ -1,0 +1,11 @@
+
+Layer0
+{
+	shader "shaders/complex.shader_c"
+
+	TextureColor "models/vehicles/lmtv/lmtv/textures/lmtv_others/lmtv_others.png"
+	TextureAmbientOcclusion "models/vehicles/lmtv/lmtv/textures/lmtv_others/lmtv_others_ao.png"
+	TextureNormal "models/vehicles/lmtv/lmtv/textures/lmtv_others/lmtv_others_normal.png"
+	TextureRoughness "models/vehicles/lmtv/lmtv/textures/lmtv_others/lmtv_others_roughness.png"
+
+}

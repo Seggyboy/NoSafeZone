@@ -1,0 +1,112 @@
+MapUI {
+    display: flex;
+    flex-direction: column; // vertical stacking
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'OCR A';
+    pointer-events: none;
+
+    .close-button {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        width: 6rem;
+        height: 6rem;
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(0, 0, 0, 0.6);
+        color: white;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        pointer-events: all;
+        font-size: 3rem;
+        font-weight: 700;
+        line-height: 1;
+        transition: all 0.2s ease;
+
+        &::before {
+            content: "X"; /* plain X works everywhere */
+            display: block;
+            position: relative;
+            top: -0.05em; /* nudge upward slightly for perfect centering */
+        }
+
+        &:hover {
+            background-color: #e63946;
+            transform: scale(1.1);
+        }
+
+        &:active {
+            transform: scale(0.95);
+            background-color: #a4161a;
+        }
+    }
+
+
+    .MapContainer {
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+        height: 100%;
+    }
+
+    .PannedLayer {
+        position: absolute;
+    }
+
+    .ZoomLayer {
+        transform-origin: top left; // important!
+        width: 100%;
+        height: 100%;
+    }
+
+    .NodeLabel {
+        position: absolute;
+        transform: translate(-50%, -100%);
+        font-size: 15px;
+        font-weight: bold;
+        color: white;
+        text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; /* Creates a strong black outline */
+        pointer-events: none;
+        white-space: nowrap;
+        user-select: none;
+    }
+
+
+    .NodeDot {
+        position: absolute;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: red;
+        transform: translate(-50%, -50%);
+        pointer-events: all; // allow interaction with the map
+    }
+
+    .NodeLine {
+        position: absolute;
+        height: 2px;
+        background-color: white;
+        transform-origin: left center;
+        transform: rotate(0deg) translateY(-50%);
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    .MapImage {
+        background-image: url("ui/traveler/map.png");
+        background-repeat: no-repeat;
+        background-size: 100% 100%; /* stretch to fill */
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 0;
+    }
+}

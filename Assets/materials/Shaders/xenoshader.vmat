@@ -1,0 +1,53 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "shaders/xenonauts_tiles.shader"
+
+	//---- Fog ----
+	g_bFogEnabled "1"
+
+	//---- Material ----
+	DirtSide "materials/default/default.tga"
+	DirtTop "materials/default/default.tga"
+	g_DirtAO "1.000"
+	g_DirtMetalness "0.000"
+	g_DirtRoughness "0.900"
+	g_DirtSideTilingMeters "0.200"
+	g_DirtTilingMeters "0.200"
+	g_GrassAO "1.000"
+	g_GrassMetalness "0.000"
+	g_GrassRoughness "0.800"
+	g_GrassSideTilingMeters "0.250"
+	g_GrassTilingMeters "0.250"
+	g_RockAO "1.000"
+	g_RockMetalness "0.000"
+	g_RockRoughness "0.600"
+	g_RockSideTilingMeters "0.150"
+	g_RockTilingMeters "0.150"
+	g_SandAO "1.000"
+	g_SandMetalness "0.000"
+	g_SandRoughness "0.950"
+	g_SandSideTilingMeters "0.300"
+	g_SandTilingMeters "0.300"
+	GrassSide "materials/default/default.tga"
+	GrassTop "materials/default/default.tga"
+	HM_UV_Offset "[0.000 0.000]"
+	MacroAlbedo "materials/default/default.tga"
+	MacroMeters "32.000"
+	MacroStrength "0.150"
+	ROAD_UV_Offset "[0.000 0.000]"
+	RoadAlbedo "materials/default/default.tga"
+	RoadAlbedoMeters "4.000"
+	RoadAO "1.000"
+	RoadImage "materials/default/default.tga"
+	RoadMetalness "0.000"
+	RoadPriority "1.000"
+	RoadRoughness "0.700"
+	RockSide "materials/default/default.tga"
+	RockTop "materials/default/default.tga"
+	SandSide "materials/default/default.tga"
+	SandTop "materials/default/default.tga"
+	WorldToHM_UVScale "[0.001 0.001]"
+	WorldToROAD_UVScale "[0.001 0.001]"
+}

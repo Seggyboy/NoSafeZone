@@ -1,0 +1,261 @@
+{
+  "__guid": "cd96ee4c-9b27-4812-a2ca-92084090f960",
+  "GameObjects": [
+    {
+      "__guid": "0197504d-c221-49e5-835c-6acb6d08bc2f",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Main Camera",
+      "Position": "-300,0,100",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.CameraComponent",
+          "__guid": "9ee2f65d-1f1c-4598-84be-031464ed83c3",
+          "__enabled": true,
+          "BackgroundColor": "0.33333,0.46275,0.52157,1",
+          "ClearFlags": "All",
+          "FieldOfView": 60,
+          "FovAxis": "Horizontal",
+          "IsMainCamera": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Orthographic": false,
+          "OrthographicHeight": 1204,
+          "Priority": 1,
+          "RenderExcludeTags": "",
+          "RenderTags": "",
+          "TargetEye": "None",
+          "Viewport": "0,0,1,1",
+          "ZFar": 10000,
+          "ZNear": 10
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "85a3e04b-990f-4232-9f9c-965712979a4c",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Directional Light",
+      "Position": "0,0,200",
+      "Rotation": "-0.2459842,0.5938582,0.2931525,0.7077327",
+      "Scale": "1,1,1",
+      "Tags": "light_directional,light",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.DirectionalLight",
+          "__guid": "f92ec6fb-2d49-4bbe-bbb1-b6d188023606",
+          "__enabled": true,
+          "FogMode": "Enabled",
+          "FogStrength": 1,
+          "LightColor": "0.91373,0.98039,1,1",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Shadows": true,
+          "SkyColor": "0,0,0,0"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "c4fb1151-9784-4b7a-b5a4-a808bdcae9f7",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Board",
+      "Position": "-635.0381,-363.6469,475.8218",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Board",
+          "__guid": "afdbec2c-66d9-4fc9-8b3b-9aa39dc5ef65",
+          "__enabled": true,
+          "DetailContainer": null,
+          "FoliageContainer": null,
+          "Length": 80,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Seed": 2,
+          "WallContainer": null,
+          "Width": 80,
+          "WorldContainer": null
+        }
+      ],
+      "Children": [
+        {
+          "__guid": "6cb4cebd-48b5-4a06-8fc3-db50412f8b92",
+          "__version": 1,
+          "Flags": 0,
+          "Name": "BattleMaster",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkInterpolation": true,
+          "NetworkOrphaned": 0,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "BattleMaster",
+              "__guid": "c520bbb1-885d-44b6-b6f0-d23a624f3932",
+              "__enabled": true,
+              "board": {
+                "_type": "component",
+                "component_id": "afdbec2c-66d9-4fc9-8b3b-9aa39dc5ef65",
+                "go": "c4fb1151-9784-4b7a-b5a4-a808bdcae9f7",
+                "component_type": "Board"
+              },
+              "EnemyType": "Zombie",
+              "NumEnemies": 5,
+              "NumPlayerUnits": 5,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "opposingUnits": {
+                "_type": "component",
+                "component_id": "156a534a-46ec-438d-ae7e-19461eeae405",
+                "go": "129b3a1d-7a0c-488b-9c2b-190419f8c939",
+                "component_type": "OpposingUnits"
+              },
+              "OpposingUnitsContainer": null,
+              "OpposingUnitsList": [],
+              "pathFinder": null,
+              "PlayerUnitCount": 0,
+              "playerUnits": {
+                "_type": "component",
+                "component_id": "02fc1bff-b0f6-4927-9c16-dcf56b79aa6b",
+                "go": "fbad8a89-828f-427a-8664-1bec63324e4c",
+                "component_type": "PlayerUnits"
+              },
+              "PlayerUnitsContainer": null,
+              "PlayerUnitsList": [],
+              "Soldiers": [],
+              "ZombieCount": 0
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "fbad8a89-828f-427a-8664-1bec63324e4c",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "PlayerUnits",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "PlayerUnits",
+                  "__guid": "02fc1bff-b0f6-4927-9c16-dcf56b79aa6b",
+                  "__enabled": true,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "129b3a1d-7a0c-488b-9c2b-190419f8c939",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "OpposingUnits",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "OpposingUnits",
+                  "__guid": "156a534a-46ec-438d-ae7e-19461eeae405",
+                  "__enabled": true,
+                  "battleMaster": null,
+                  "KnownEnemy": [],
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null
+                }
+              ],
+              "Children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {},
+    "NavMesh": {
+      "Enabled": false,
+      "IncludeStaticBodies": true,
+      "IncludeKeyframedBodies": true,
+      "EditorAutoUpdate": true,
+      "AgentHeight": 64,
+      "AgentRadius": 16,
+      "AgentStepSize": 18,
+      "AgentMaxSlope": 40,
+      "ExcludedBodies": "",
+      "IncludedBodies": ""
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": null,
+  "Description": null,
+  "__references": [],
+  "__version": 3
+}

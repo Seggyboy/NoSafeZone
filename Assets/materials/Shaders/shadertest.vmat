@@ -1,0 +1,36 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "shaders/tileshaders.shader"
+
+	//---- Blending ----
+	F_ADDITIVE_BLEND 1
+
+	BldgAlbedo "tiles/roughwood.png"
+	BldgMask "[0.000000 0.000000 0.000000 0.000000]"
+	DirtSide "materials/terrain/Ground089_2K-JPG/Ground089_2K-JPG_Color.jpg"
+	DirtSide_N "materials/terrain/Ground089_2K-JPG/Ground089_2K-JPG_NormalGL.jpg"
+	DirtTop "materials/terrain/Ground089_2K-JPG/Ground089_2K-JPG_Color.jpg"
+	DirtTop_N "materials/terrain/Ground089_2K-JPG/Ground089_2K-JPG_NormalGL.jpg"
+	g_flInvMetersPerTexel "0.000"
+	g_flRoadEdgeFeather "0.036"
+	g_vOverlayOrigin "[1.000 1.000]"
+	GrassSide "materials/terrain/Grass005_2K-JPG/Grass005_2K-JPG_Color.jpg"
+	GrassSide_N "materials/terrain/Ground089_2K-JPG/Ground089_2K-JPG_NormalGL.jpg"
+	GrassTop "materials/terrain/Ground089_2K-JPG/Ground089_2K-JPG_Color.jpg"
+	GrassTop_N "materials/terrain/Grass005_2K-JPG/Grass005_2K-JPG_NormalGL.jpg"
+	RoadAlbedo "tiles/asphalt.png"
+	RoadMask "[0.000000 0.000000 0.000000 0.000000]"
+	RockSide "materials/terrain/Rock061_2K-JPG/Rock061_2K-JPG_Color.jpg"
+	RockSide_N "materials/terrain/Rock061_2K-JPG/Rock061_2K-JPG_NormalGL.jpg"
+	RockTop "materials/terrain/Rock061_2K-JPG/Rock061_2K-JPG_Color.jpg"
+	RockTop_N "materials/terrain/Ground089_2K-JPG/Ground089_2K-JPG_NormalGL.jpg"
+	SandSide "materials/terrain/Ground089_2K-JPG/Ground089_2K-JPG_Color.jpg"
+	SandSide_N "materials/terrain/Ground051_2K-JPG/Ground051_2K-JPG_NormalGL.jpg"
+	SandTop "materials/terrain/Ground089_2K-JPG/Ground089_2K-JPG_Color.jpg"
+	SandTop_N "materials/terrain/Ground051_2K-JPG/Ground051_2K-JPG_NormalGL.jpg"
+
+	//---- Fog ----
+	g_bFogEnabled "1"
+}

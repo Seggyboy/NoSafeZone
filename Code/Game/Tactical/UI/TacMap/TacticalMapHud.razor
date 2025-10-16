@@ -1,0 +1,144 @@
+@using Sandbox
+@using Sandbox.UI
+@using System;
+@namespace Sandbox
+@inherits PanelComponent
+
+<div class="tactical-map-hud">
+	@if (Controller?.PlayersTurn == true)
+	{
+		<div class="hud-box">
+			<button class="end-turn" @onclick="@EndTurn">End Turn</button>
+		</div>
+	}
+	else
+	{
+		<div class="hud-box">
+			<span class="turn-label">Waiting for AI...</span>
+		</div>
+	}
+</div>
+
+<div class="action-bar">
+	@if (Controller?.PlayersTurn == true)
+	{
+		<div class="action-bar-box">
+			<div class="action-button-fire" onclick="@StartAttack"></div>
+			<div class="action-button-reload" onclick="@Reload"></div>
+			<div class="action-button-throw">Action 3</div>
+		</div>
+		@if (Controller?.State == ControllerStates.AttackAction)
+		{
+
+			<div class="attack-menu">
+				<div class="attack-button" onclick="@CancelAttack">Cancel Attack</div>
+				<div class="attack-description">Left click on a tile to shoot.</div>
+			</div>
+
+		}
+	}
+
+	
+		
+	
+</div>
+
+@if (Controller?.PlayersTurn == true && Controller.SelectedUnit != null)
+	{
+		<div class="character-card-wrapper">
+			<div class="character-card-background">
+
+				<div class="character-name">@(Controller?.SelectedUnit.GameObject.Name)</div>
+
+				<div class="health-bar">
+					<div class="health-fill" style="width:@((float) ( (float)Controller.SelectedUnit.Health/Controller.SelectedUnit.MaxHealth) * 100)%; "></div>
+				</div>
+				<div class="health-text">@(Math.Round(((float)Controller.SelectedUnit.Health / Controller.SelectedUnit.MaxHealth) * 100))%</div>
+
+				<div class="tu-bar">
+					<div class="tu-fill" style="width:@((float) ( (float) Controller.SelectedUnit.TimeUnits/Controller.SelectedUnit.MaxTimeUnits) * 100)%; "></div>
+				</div>
+				<div class="tu-text">@Controller.SelectedUnit.TimeUnits/@Controller.SelectedUnit.MaxTimeUnits</div>
+			</div>
+		</div>
+	}	
+
+
+@code {
+
+	[Property] public IsometricController Controller { get; set; }
+	[Property] public Board board { get; set; }
+	[Property] public CameraComponent Camera { get; set; }
+
+	// ===== Optim UI state =====
+	string CurrentStyle = "display: none;";
+	private float _nextUiUpdateAt;
+	private const float UiHzInterval = 1f / 45f; // cap to 45 Hz to reduce layout thrash
+	private Vector2 _lastUiPos;
+	private float _lastUiScale;
+
+	protected override void OnUpdate()
+	{
+		// Don’t hammer the renderer when nothing to show
+		if (Controller?.SelectedUnit == null || Camera == null)
+		{
+			if (CurrentStyle != "display: none;")
+			{
+				CurrentStyle = "display: none;";
+				StateHasChanged();
+			}
+			return;
+		}
+
+		// Throttle UI recompute
+		if (Time.Now < _nextUiUpdateAt)
+			return;
+		_nextUiUpdateAt = Time.Now + UiHzInterval;
+
+		// Quantize to integer pixels so style string stops churn
+		var worldPos = Controller.SelectedUnit.WorldPosition + new Vector3(0, 0, 250);
+		var screenPos = Camera.PointToScreenPixels(worldPos);
+		int left = (int)MathF.Round(screenPos.x);
+		int top = (int)MathF.Round(screenPos.y);
+
+		// Keep card from flickering size by quantizing scale too
+		var scale = MathF.Max(0.1f, (1f / Controller.zoom) / 5f);
+		var qScale = (float)Math.Round(scale, 3); // granularity is plenty
+
+		// Only re-render when something actually changed
+		if (_lastUiPos.x == left && _lastUiPos.y == top && Math.Abs(qScale - _lastUiScale) < 0.0005f)
+			return;
+
+		_lastUiPos = new Vector2(left, top);
+		_lastUiScale = qScale;
+
+		CurrentStyle = $"left:{left}px; top:{top}px; display:flex; transform:translate(-50%,-50%) scale({_lastUiScale})";
+		StateHasChanged();
+	}
+
+	void EndTurn() => Controller?.EndTurn();
+	void StartAttack() => Controller?.StartAttack();
+
+	public void CancelAttack() => Controller?.StartMove();
+
+	void InitAttack()
+	{
+		if (Controller?.TargetUnit == null) return;
+		Controller.SelectedUnit?.ShootIndex((int) Controller?.TargetUnit?.CurrentIndex);
+	}
+
+	void Reload() => Controller?.SelectedUnit?.Reload();
+
+	// Keep the hash lean; omit rapidly-changing world pos so we avoid unnecessary rebuilds
+	protected override int BuildHash()
+	{
+		var selectedUnit = Controller?.SelectedUnit;
+		return System.HashCode.Combine(
+			selectedUnit != null,
+			Controller?.PlayersTurn,
+			Controller?.State,
+
+			selectedUnit?.Health
+		);
+	}
+}

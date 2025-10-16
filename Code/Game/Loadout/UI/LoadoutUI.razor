@@ -1,0 +1,195 @@
+@using Sandbox;
+@using Sandbox.UI;
+@inherits PanelComponent
+@namespace Sandbox
+
+<root>
+
+	<div class="loadout-wrapper">
+
+		<div class="loadout-container">
+
+
+			<div class="loadout-title">PLATOON ROSTER</div>
+
+			<!-- Leadership Display -->
+			<div class="squad-title">HEADQUARTERS</div>
+			<div class="squad-container">
+				
+				@foreach (var kvp in HeadquarterElement)
+				{
+					var type = kvp.Key;
+					var soldier = kvp.Value;
+					<div class="soldier-card" @onclick="@(() => SetLeader(soldier))">
+						<span class="soldier-name">@(soldier.Ranks + " " + soldier.LastName)</span>
+						<span class="soldier-role">@(type.ToString())</span>
+					</div>
+				}
+			</div>
+
+			<!-- Squad Display -->
+			@foreach (var squad in Squads)
+			{
+				<div class="squad-title">Squad</div>
+				<div class="squad-container">
+					
+					@foreach (var soldier in squad.Soldiers)
+					{
+						<div class="soldier-card" @onclick="@(() => AddSelectedSoldier(soldier))">
+							<span class="soldier-name">@(soldier.Ranks + " " + soldier.LastName)</span>
+							<span class="soldier-role">@(soldier.Class)</span>
+						</div>
+					}
+				</div>
+			}
+		</div>
+
+		<div class="loadout-right-column">
+
+			<div class="loadout-selection-container"> 
+				<div class="loadout-selection-title">STRIKE TEAM PERSONNEL: @(CurrentSoldiers + "/" + MaxSoldiers) </div>
+				<div class="loadout-selection-title"> Expected Contact: 1000 Biters </div>
+
+			
+
+
+
+
+				<!-- Leadership Display -->
+				<div class="squad-title">Leadership</div>
+				<div class="leader-container">
+					
+
+					@if(SelectedLeader !=null)
+					{
+						<div class="soldier-card">
+							<span class="soldier-name">@(SelectedLeader.Ranks + " " + SelectedLeader.LastName)</span>
+							<span class="soldier-role">@(SelectedLeader.Class)</span>
+						</div>
+					}
+					else
+					{
+						<div class="soldier-card" style="opacity: 0.4; pointer-events: none; filter: grayscale(100%);">
+							<span class="soldier-name">No Leader Selected</span>
+							<span class="soldier-role"></span>
+						</div>
+
+
+					}
+
+
+				</div>
+				<div class="squad-title">Operators</div>
+				<div class="squad-container">
+					
+					@foreach (var soldier in SelectedSoldiers)
+					{
+
+
+						<div class="soldier-card">
+							<span class="soldier-name">@($"{soldier.Ranks} {soldier.LastName}")</span>
+							<span class="soldier-role">@soldier.Class</span>
+						</div>
+
+					}
+					@for(int i = 0; i<MaxSoldiers - SelectedSoldiers.Count - 1; i++)
+					{
+						<div class="soldier-card"  style=" opacity: 0.4; pointer-events: none; filter: grayscale(100%);">
+							<span class="soldier-name">Open Slot</span>
+						<span class="soldier-role"></span>
+						</div>
+					}
+				</div>
+
+
+				<div class="loadout-step-off" @onclick="@StepOff">Step Off</div>
+
+
+
+			</div>
+
+
+
+
+
+		</div>
+
+	</div>
+</root>
+
+
+@code
+{
+	[Property] public SoldierTracker Tracker { get; set; }
+	[Property] public Headquarters HQ => Tracker?.HQ ?? null;
+	[Property] public List<Squad> Squads => HQ?.Squads ?? null;
+	[Property] public Dictionary<SoldierTypes, Soldier> HeadquarterElement => HQ?.Leaders ?? null;
+	[Property]public Soldier SelectedLeader { get; set; } = null;
+	[Property] public List<Soldier> SelectedSoldiers { get; set; } = new();
+	[Property] public int CurrentSoldiers => SelectedSoldiers.Count + (SelectedLeader != null ? 1 : 0);
+	[Property] public int MaxSoldiers = 8;
+	[Property] public int MinSoldiers = 1;
+	[Property] public TacticalScenePayload Payload { get; set; } = null;
+	[Property] public GameManager GameManager { get; set; } = null;
+
+
+	public string MyStringValue { get; set; } = "Hello World!";
+
+	protected override void OnUpdate()
+	{
+		if( Tracker == null)
+		{
+			Tracker = Scene.GetAllComponents<SoldierTracker>().FirstOrDefault();
+
+		}
+
+		if( Payload == null)
+		{
+			Payload = Scene.GetAllComponents<TacticalScenePayload>().FirstOrDefault();
+		}
+
+		if (GameManager == null)
+		{
+			GameManager = Scene.GetAllComponents<GameManager>().FirstOrDefault();
+		}
+	}
+
+	public void AddSelectedSoldier(Soldier soldier)
+	{
+		if (SelectedSoldiers.Count < MaxSoldiers + 1 && !SelectedSoldiers.Contains(soldier))
+		{
+			SelectedSoldiers.Add(soldier);
+		}
+
+	}
+
+	public void SetLeader(Soldier soldier)
+	{
+		Log.Info("trying to set leader");
+
+		SelectedLeader = soldier;
+
+
+	}
+
+	public void StepOff()
+	{
+		SelectedSoldiers.Add(SelectedLeader);
+		Payload.PlayerSoldiers = SelectedSoldiers;
+		Payload.NumPlayerUnits = SelectedSoldiers.Count;
+		GameManager.SetState(GameStates.Tactical);
+	}
+
+	
+
+
+
+	public Soldier GetSoldier(int index)
+	{
+		return SelectedSoldiers[index];
+	}
+	/// <summary>
+	/// the hash determines if the system should be rebuilt. If it changes, it will be rebuilt
+	/// </summary>
+	protected override int BuildHash() => System.HashCode.Combine( SelectedSoldiers, SelectedLeader );
+}

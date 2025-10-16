@@ -1,0 +1,146 @@
+{
+  "RootObject": {
+    "__guid": "9cf1d402-e001-4fd8-b2b0-878922c33466",
+    "__version": 1,
+    "Flags": 0,
+    "Name": "Tile (42)",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkInterpolation": true,
+    "NetworkOrphaned": 0,
+    "OwnerTransfer": 1,
+    "Components": [
+      {
+        "__type": "Tile",
+        "__guid": "60025c5a-5234-4b38-ab2e-7367590bd1e0",
+        "__enabled": true,
+        "BlocksVision": false,
+        "BrokenWindow": false,
+        "BuildingDefinition": null,
+        "BuildingID": 0,
+        "Corner": false,
+        "Corridor": false,
+        "DetailObject": null,
+        "Door": false,
+        "EastWall": false,
+        "Explored": false,
+        "Floor": false,
+        "FoliageObject": null,
+        "FullCover": false,
+        "Generated": false,
+        "HalfCover": false,
+        "IsOccupied": false,
+        "IsWalkable": true,
+        "NorthWall": false,
+        "NotVisible": false,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "OpenDoor": false,
+        "RegionID": 0,
+        "ReservedBy": null,
+        "Road": false,
+        "RoomID": 0,
+        "RoomType": null,
+        "Selected": false,
+        "SouthWall": false,
+        "TownCenter": false,
+        "unit": null,
+        "Visible": false,
+        "Wall": false,
+        "WallObject": {
+          "_type": "gameobject",
+          "go": "9cf1d402-e001-4fd8-b2b0-878922c33466"
+        },
+        "WestWall": false,
+        "Window": false,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      {
+        "__type": "Sandbox.SkinnedModelRenderer",
+        "__guid": "982170f0-f9a2-49d6-88b2-ca206facc643",
+        "__enabled": true,
+        "AnimationGraph": null,
+        "BodyGroups": 18446744073709551615,
+        "BoneMergeTarget": null,
+        "CreateAttachments": false,
+        "CreateBoneObjects": false,
+        "MaterialGroup": null,
+        "MaterialOverride": null,
+        "Materials": null,
+        "Model": "models/walls/floor_residential.vmdl",
+        "Morphs": {},
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "Parameters": {
+          "bools": {},
+          "ints": {},
+          "floats": {},
+          "vectors": {},
+          "rotations": {}
+        },
+        "PlaybackRate": 1,
+        "RenderOptions": {
+          "GameLayer": true,
+          "OverlayLayer": false,
+          "BloomLayer": false,
+          "AfterUILayer": false
+        },
+        "RenderType": "On",
+        "Sequence": {
+          "Name": null,
+          "Looping": true,
+          "Blending": false
+        },
+        "Tint": "1,1,1,1",
+        "UseAnimGraph": true
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "8fa4d20f-ceac-48f3-85d5-40dfee66ab8c",
+        "__version": 1,
+        "__Prefab": "prefabs/buildings/buildingtiles/residential/cornerbottomright.prefab",
+        "__PrefabInstancePatch": {
+          "AddedObjects": [],
+          "RemovedObjects": [],
+          "PropertyOverrides": [
+            {
+              "Target": {
+                "Type": "GameObject",
+                "IdValue": "cbad468d-3475-4e18-98a2-f3d6f4986f80"
+              },
+              "Property": "Rotation",
+              "Value": "0,-0,-0.7071068,0.7071068"
+            }
+          ],
+          "MovedObjects": []
+        },
+        "__PrefabIdToInstanceId": {
+          "cbad468d-3475-4e18-98a2-f3d6f4986f80": "8fa4d20f-ceac-48f3-85d5-40dfee66ab8c",
+          "5d622f07-2a3f-426a-994b-679a9e2a1a27": "bc416d4d-8096-4278-a76b-37503a1407bd"
+        }
+      }
+    ]
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "MenuPath": null,
+  "MenuIcon": null,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

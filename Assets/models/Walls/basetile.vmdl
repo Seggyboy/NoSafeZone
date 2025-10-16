@@ -1,0 +1,189 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc29:version{3cec427c-1b0e-4d48-a90a-0436f33a6041} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "MaterialGroupList"
+				children = 
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps = 
+						[
+							{
+								from = "plane.vmat"
+								to = "tiles/sand.vmat"
+							},
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+					{
+						_class = "MaterialGroup"
+						name = "grass"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/grass.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "asphalt"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/asphalt.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "rough_wood"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/roughwood.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "nice_wood"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/nicewoodfloor.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "good_wood"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/wood.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "carpet"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/carpet.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "linoleum"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/linoleum.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "marble_tile"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/marbletiles.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "concrete_tile01"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/concretetile01.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "concrete"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/concrete.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "checker_tile"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/gasstationtile.vmat"
+							},
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "blue_tile"
+						remaps = 
+						[
+							{
+								from = "tiles/sand.vmat"
+								to = "tiles/blue_tile.vmat"
+							},
+						]
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderMeshFile"
+						filename = "models/walls/basetile.fbx"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"Plane",
+							]
+						}
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

@@ -1,0 +1,462 @@
+@using Sandbox;
+@using Sandbox.UI;
+@using Sandbox.Tasks;
+@using System.Threading.Tasks;
+@inherits PanelComponent
+
+@namespace Sandbox
+
+
+@if(ShouldDraw)
+{
+	<root>
+		@if(ActiveSubMenu == SubMenus.NONE)
+		{
+			@switch (ActiveTab)
+			{
+
+
+				case RestTab.PLATOON:
+					<div class="top-panel">
+						<button onclick="@(() => EnterSubTab(SubMenus.REST))">REST</button>
+						<button onclick="@(() => EnterSubTab(SubMenus.KILL))">KILL</button>
+						<button onclick="@(() => EnterSubTab(SubMenus.WALKTHELINE))">WALK THE LINE</button>
+					</div>
+
+					<div class="squad-status">
+						<div class="squad-display">
+
+							@foreach (var squad in SoldierTracker.HQ.Squads)
+							{
+								<div class="squad">
+									<span class="squad-name">@($"Squad {SoldierTracker.HQ.Squads.IndexOf(squad) + 1}")</span>
+									<div class="health-bar">
+										<div class="health-fill" style="width:@($"{squad.GetAverageHealth()}%")"></div>
+									</div>
+								</div>
+							}
+
+						</div>
+					</div>
+
+					break;
+				case RestTab.CONVOY:
+					<div class="top-panel">
+						<button onclick="@(() => EnterSubTab(SubMenus.REPAIR))">REPAIR</button>
+						<button onclick="@(() => EnterSubTab(SubMenus.SETSPEED))">SET SPEED</button>
+					</div>
+					break;
+				case RestTab.SUPPLY:
+					<div class="top-panel">
+						<button onclick="@(() => EnterSubTab(SubMenus.SCAVENGE))">SCAVENGE</button>
+						<button onclick="@(() => EnterSubTab(SubMenus.MEALPLAN))">MEAL PLAN</button>
+						<button onclick="@(() => EnterSubTab(SubMenus.TRADE))">TRADE</button>
+					</div>
+					break;
+				case RestTab.LOCALS:
+					<div class="top-panel">
+						<button onclick="@(() => EnterSubTab(SubMenus.BUY))">BUY</button>
+						<button onclick="@(() => EnterSubTab(SubMenus.SELL))">SELL</button>
+						<button onclick="@(() => EnterSubTab(SubMenus.JOBS))">JOBS</button>
+						<button onclick="@(() => EnterSubTab(SubMenus.RECRUIT))">RECRUIT</button>
+					</div>
+					break;
+				case RestTab.BACK:
+					<div class="top-panel">
+					</div>
+					break;
+			}
+
+
+			<div class="bottom-bar">
+
+				<div class="@GetButtonClass(RestTab.PLATOON)" @onclick="@(()=>SetTab(RestTab.PLATOON))">PLATOON</div>
+				<div class="@GetButtonClass(RestTab.CONVOY)" @onclick="@(()=>SetTab(RestTab.CONVOY))">CONVOY</div>
+				<div class="@GetButtonClass(RestTab.SUPPLY)" @onclick="@(()=>SetTab(RestTab.SUPPLY))">SUPPLY</div>
+				<div class="@GetButtonClass(RestTab.LOCALS)" @onclick="@(()=>SetTab(RestTab.LOCALS))">LOCALS</div>
+				<div class="@GetButtonClass(RestTab.BACK)" @onclick="@(()=>Close())">BACK</div>
+			</div>
+		}
+		else
+		{
+			switch(ActiveSubMenu)
+			{
+				case SubMenus.REST:
+
+
+					<div class="slider-screen">
+
+						<div class="submenu-title">HOURS TO REST: @restHours</div>
+						<SliderControl
+						class="x-slider-expand"
+						@OnValueChanged=@((float value) => restHours = (int) value )
+						Min=@(0)
+						Max=@(12)
+						Step=@(1)
+						Value=@(restHours)/>
+
+
+						@if(ShouldDrawRestButton)
+						{
+							<button class="rest-button" onclick="@(()=>Rest(restHours))">REST</button>
+						}
+
+
+
+						<div class="squad-status-container">
+							<div class="squad-display">
+
+								@foreach (var squad in SoldierTracker.HQ.Squads)
+								{
+									<div class="squad">
+										<span class="squad-name">@($"Squad {SoldierTracker.HQ.Squads.IndexOf(squad) + 1}")</span>
+										<div class="health-bar">
+											<div class="health-fill" style="width:@($"{squad.GetAverageHealth()}%")"></div>
+										</div>
+									</div>
+								}
+
+							</div>
+						</div>
+
+						@if (ShouldDrawRestButton)
+						{
+							<button class="close-button" onclick="@CloseSubTab">BACK</button>
+						}
+
+
+
+					</div>
+
+
+
+
+
+
+					break;
+
+
+
+				case SubMenus.KILL:
+					<div class="top-panel">
+						<button>KILL</button>
+						<button onclick="@CloseSubTab">CLOSE</button>
+					</div>
+					break;
+				case SubMenus.WALKTHELINE:
+					<div class="walk-panel">
+
+
+						<div class="centered-buttons">
+							<div class="walk-button" onclick=@(()=>EnterSubTab(SubMenus.INSPECT_ONE))>1ST SQUAD</div>
+							<div class="walk-button" onclick=@(()=>EnterSubTab(SubMenus.INSPECT_TWO))>2ND SQUAD</div>
+							<div class="walk-button" onclick=@(()=>EnterSubTab(SubMenus.INSPECT_THREE))>3RD SQUAD</div>
+							<div class="walk-button" onclick=@(()=>EnterSubTab(SubMenus.INSPECT_FOUR))>4TH SQUAD</div>
+						</div>
+
+						<div class="text-description-bottom">
+							<div class="text-description">SPEND 1 HOUR TO INSPECT A SQUAD</div>
+
+						</div>
+
+						<div class="back-button" onclick="@CloseSubTab">BACK</div>
+					</div>
+
+
+					break;
+				case SubMenus.INSPECT_ONE:
+					<div class="top-panel">
+						<button>INSPECT_ONE</button>
+						<button onclick=@(()=>EnterSubTab(SubMenus.WALKTHELINE))>CLOSE</button>
+					</div>
+					break;
+				case SubMenus.INSPECT_TWO:
+					<div class="top-panel">
+						<button>INSPECT_TWO</button>
+						<button onclick=@(()=>EnterSubTab(SubMenus.WALKTHELINE))>CLOSE</button>
+					</div>
+					break;
+				case SubMenus.INSPECT_THREE:
+					<div class="top-panel">
+						<button>INSPECT_THREE</button>
+						<button onclick=@(()=>EnterSubTab(SubMenus.WALKTHELINE))>CLOSE</button>
+					</div>
+					break;
+				case SubMenus.INSPECT_FOUR:
+					<div class="top-panel">
+						<button>INSPECT_FOUR</button>
+						<button onclick=@(()=>EnterSubTab(SubMenus.WALKTHELINE))>CLOSE</button>
+					</div>
+					break;
+				case SubMenus.REPAIR:
+					<div class="top-panel">
+						<button>REPAIR</button>
+						<button onclick="@CloseSubTab">CLOSE</button>
+					</div>
+					break;
+				case SubMenus.SETSPEED:
+					<div class="walk-panel">
+						<div class="centered-buttons">
+							<div class="walk-button" onclick=@(()=>EnterSubTab(SubMenus.INSPECT_ONE))>DOUBLE TIME</div>
+							<div class="walk-button" onclick=@(()=>EnterSubTab(SubMenus.INSPECT_TWO))>TRAVELLING</div>
+							<div class="walk-button" onclick=@(()=>EnterSubTab(SubMenus.INSPECT_THREE))>SLOW</div>
+						</div>
+
+						<div class="back-button" onclick="@CloseSubTab">BACK</div>
+
+					</div>
+					break;
+				case SubMenus.SCAVENGE:
+					<div class="top-panel">
+						<button>SCAVENGE</button>
+						<button onclick="@EnterLoadOut">CLOSE</button>
+					</div>
+					break;
+				case SubMenus.MEALPLAN:
+					<div class="top-panel">
+						<button>MEAL PLAN</button>
+						<button onclick="@CloseSubTab">CLOSE</button>
+					</div>
+					break;
+				case SubMenus.TRADE:
+					<div class="top-panel">
+						<button>TRADE</button>
+						<button onclick="@CloseSubTab">CLOSE</button>
+					</div>
+					break;
+				case SubMenus.BUY:
+					<div class="top-panel">
+						<button>BUY</button>
+						<button onclick="@CloseSubTab">CLOSE</button>
+					</div>
+					break;
+
+				case SubMenus.SELL:
+					<div class="top-panel">
+						<button>SELL</button>
+						<button onclick="@CloseSubTab">CLOSE</button>
+					</div>
+					break;
+				case SubMenus.JOBS:
+					<div class="top-panel">
+						<button>JOBS</button>
+						<button onclick="@CloseSubTab">CLOSE</button>
+					</div>
+					break;
+
+				case SubMenus.RECRUIT:
+					<div class="top-panel">
+						<button>RECRUIT</button>
+						<button onclick="@CloseSubTab">CLOSE</button>
+					</div>
+					break;
+
+
+
+
+
+
+
+
+
+			}
+		}
+
+	</root>
+}
+
+
+
+@code
+{
+	[Property] ScreenPanel HudPanel { get; set; }
+	[Property] GameManager GameManager { get; set; }
+	[Property] SoldierTracker SoldierTracker { get; set; }
+	[Property] Traveler Traveler { get; set; }
+	[Property] ResourceSimulator ResourceSimulator { get; set; }
+	[Property] ResourceTracker ResourceTracker { get; set; }
+	[Property] RestMenu RestMenu { get; set; }
+	[Property] private bool ShouldDraw = true;
+	private bool IsLocked = false;
+	private bool ShouldDrawRestButton = true;
+	private RestTab ActiveTab = RestTab.PLATOON;
+	private SubMenus ActiveSubMenu = SubMenus.NONE;
+
+	private int restHours = 2;
+
+
+	protected override void OnStart()
+	{
+		TravelerEvents.PatrolBaseEvent += Open;
+		GameManager = Scene.GetAllComponents<GameManager>().FirstOrDefault();	
+		SoldierTracker = Scene.GetAllComponents<SoldierTracker>().FirstOrDefault();
+
+	}
+
+	protected override void OnDestroy()
+	{
+		TravelerEvents.PatrolBaseEvent -= Open;
+
+	}
+
+	public async void Rest(int hours)
+	{
+		ShouldDrawRestButton = false;
+		if(RestMenu ==null)
+		{
+			return;
+		}
+		for (int i = 0; i < hours; i++)
+		{
+			await PlayBloopSequenceAsync();
+			restHours -= 1;
+			RestMenu.Rest(1);
+		}
+
+		
+		ShouldDrawRestButton = true;
+	}
+
+	string GetButtonClass(RestTab tab)
+	{
+		return ActiveTab == tab ? "active-button" : "button";
+	}
+
+	public void Close()
+	{
+		if (IsLocked)
+			return;
+		PlayClickSound();
+		if (HudPanel != null)
+		{
+			HudPanel.Enabled = false;
+		}
+
+	}	
+
+
+	public void Open()
+	{
+		if (IsLocked)
+			return;
+		if (HudPanel != null)
+		{
+			HudPanel.Enabled = true;
+		}
+
+	}
+
+	public void EnterLoadOut()
+	{
+		if (GameManager != null)
+		{
+			GameManager.SetState(GameStates.Loadout);
+
+
+
+		}
+
+	}
+
+
+
+	private void PlayClickSound()
+	{
+		if (IsLocked)
+			return;
+		Sound.Play("click_1");
+	}
+	private void SetTab(RestTab tab)
+	{
+		if (IsLocked)
+			return;
+		PlayClickSound();
+		ActiveTab = tab;
+	}
+
+	private void CloseSubTab()
+	{
+		if (IsLocked)
+			return;
+		PlayClickSound();
+		ActiveSubMenu = SubMenus.NONE;
+	}
+
+	private void EnterSubTab(SubMenus tab)
+	{
+		if (IsLocked)
+			return;
+		PlayClickSound();
+		ActiveSubMenu = tab;
+	}
+
+
+	private async Task PlayBloopSequenceAsync(bool blockUI = false)
+	{
+		if(blockUI)
+		{
+			IsLocked = true;
+			ShouldDraw = false;
+		}
+		
+
+		Sound.Play("countdown_bloop");
+
+		await GameTask.DelaySeconds(2.5f); // approximate sound length
+
+		if (blockUI)
+		{
+			IsLocked = false;
+			ShouldDraw = true;
+		}
+	}
+
+	private enum RestTab
+	{
+		PLATOON,
+		CONVOY,
+		SUPPLY,
+		LOCALS,
+		BACK
+	}
+
+	private enum SubMenus
+	{
+		NONE,
+		REST,
+		KILL,
+		WALKTHELINE,
+		REPAIR,
+		SETSPEED,
+		SCAVENGE,
+		MEALPLAN,
+		TRADE,
+		BUY,
+		SELL,
+		JOBS,
+		RECRUIT,
+		INSPECT_ONE,
+		INSPECT_TWO,
+		INSPECT_THREE,
+		INSPECT_FOUR
+
+	}
+
+	/// <summary>
+	/// the hash determines if the system should be rebuilt. If it changes, it will be rebuilt
+	/// </summary>
+	protected override int BuildHash()
+	{
+		if (SoldierTracker == null || SoldierTracker.HQ == null)
+			return ActiveTab.GetHashCode();
+
+		// Combine all squad average healths into one stable hash
+		int healthHash = 0;
+		foreach (var squad in SoldierTracker.HQ.Squads)
+		{
+			healthHash = System.HashCode.Combine(healthHash, squad.GetAverageHealth());
+		}
+
+		return System.HashCode.Combine(ActiveTab, healthHash, ShouldDraw, restHours);
+	}
+}

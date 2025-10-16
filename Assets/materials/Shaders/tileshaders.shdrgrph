@@ -1,0 +1,2818 @@
+{
+  "IsSubgraph": false,
+  "Path": "materials/shaders/tileshaders.shdrgrph",
+  "Model": null,
+  "Title": null,
+  "Description": "Feathered Alpha Roads",
+  "Category": null,
+  "Icon": null,
+  "AddToNodeLibrary": false,
+  "BlendMode": "Opaque",
+  "ShadingModel": "Lit",
+  "Domain": "Surface",
+  "PreviewSettings": {
+    "RenderBackfaces": false,
+    "EnableShadows": true,
+    "ShowGround": false,
+    "ShowSkybox": true,
+    "BackgroundColor": "0,0,0,1",
+    "Tint": "1,1,1,1"
+  },
+  "Version": 1,
+  "nodes": [
+    {
+      "_class": "Result",
+      "DefaultOpacity": 1,
+      "DefaultRoughness": 1,
+      "DefaultMetalness": 0,
+      "DefaultAmbientOcclusion": 1,
+      "Identifier": "0",
+      "Position": "4692,2928",
+      "HandleOffsets": {},
+      "Albedo": {
+        "Identifier": "167",
+        "Output": "Result"
+      },
+      "Normal": {
+        "Identifier": "141",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "GrassTop",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "1",
+      "Position": "-588,-336",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "RockTop",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "2",
+      "Position": "-588,-132",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "DirtTop",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "3",
+      "Position": "-588,72",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "SandTop",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "4",
+      "Position": "-588,288",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "GrassSide",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "5",
+      "Position": "-576,1080",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "RockSide",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "6",
+      "Position": "-564,1308",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "DirtSide",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "7",
+      "Position": "-564,1512",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "SandSide",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "8",
+      "Position": "-564,1752",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "VertexColor",
+      "Identifier": "9",
+      "Position": "-2028,300",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "SplitVector",
+      "Identifier": "10",
+      "Position": "-1836,300",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "9",
+        "Output": "RGB"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 3,
+      "Identifier": "11",
+      "Position": "-1632,312",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "10",
+        "Output": "X"
+      }
+    },
+    {
+      "_class": "Round",
+      "Identifier": "12",
+      "Position": "-1524,324",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "11",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Float",
+      "Min": 0,
+      "Max": 1,
+      "Value": 0,
+      "Name": "",
+      "IsAttribute": false,
+      "UI": {
+        "Type": "Default",
+        "Step": 0,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "13",
+      "Position": "-2076,1956",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "Float",
+      "Min": 0,
+      "Max": 1,
+      "Value": 1,
+      "Name": "",
+      "IsAttribute": false,
+      "UI": {
+        "Type": "Default",
+        "Step": 0,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "14",
+      "Position": "-2076,2052",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "Float",
+      "Min": 0,
+      "Max": 1,
+      "Value": 2,
+      "Name": "",
+      "IsAttribute": false,
+      "UI": {
+        "Type": "Default",
+        "Step": 0,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "15",
+      "Position": "-2076,2148",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "Float",
+      "Min": 0,
+      "Max": 1,
+      "Value": 3,
+      "Name": "",
+      "IsAttribute": false,
+      "UI": {
+        "Type": "Default",
+        "Step": 0,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "16",
+      "Position": "-2076,2244",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "Subtract",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "17",
+      "Position": "-1764,1944",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "12",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "13",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Subtract",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "18",
+      "Position": "-1764,2040",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "12",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "14",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Subtract",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "19",
+      "Position": "-1764,2160",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "12",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "15",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Subtract",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "20",
+      "Position": "-1788,2256",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "12",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "16",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Abs",
+      "Identifier": "21",
+      "Position": "-1632,1968",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "17",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Abs",
+      "Identifier": "22",
+      "Position": "-1632,2064",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "18",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Abs",
+      "Identifier": "23",
+      "Position": "-1632,2172",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "19",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Abs",
+      "Identifier": "24",
+      "Position": "-1632,2268",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "20",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Round",
+      "Identifier": "25",
+      "Position": "-1536,1968",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "21",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Round",
+      "Identifier": "26",
+      "Position": "-1524,2076",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "22",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Round",
+      "Identifier": "27",
+      "Position": "-1524,2280",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "24",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Round",
+      "Identifier": "28",
+      "Position": "-1524,2184",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "23",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "29",
+      "Position": "-1380,1968",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "25",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "30",
+      "Position": "-1368,2172",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "28",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "31",
+      "Position": "-1380,2076",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "26",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "32",
+      "Position": "-1368,2280",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "27",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "33",
+      "Position": "-1236,1968",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "29",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "34",
+      "Position": "-1212,2172",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "30",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureCoord",
+      "UseSecondaryCoord": false,
+      "Tiling": "1,1",
+      "Identifier": "35",
+      "Position": "-1224,-528",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "36",
+      "Position": "-1224,2064",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "31",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "37",
+      "Position": "-1212,2280",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "32",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "38",
+      "Position": "-84,-264",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "1",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "33",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "39",
+      "Position": "-96,168",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "3",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "34",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "40",
+      "Position": "-96,-60",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "2",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "36",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "41",
+      "Position": "-96,372",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "4",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "37",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "42",
+      "Position": "-72,1164",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "5",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "33",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "43",
+      "Position": "-72,1620",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "7",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "34",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "44",
+      "Position": "-72,1392",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "6",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "36",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "45",
+      "Position": "-72,1824",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "8",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "37",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "46",
+      "Position": "132,1260",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "42",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "44",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "47",
+      "Position": "132,1704",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "43",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "45",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "48",
+      "Position": "276,1464",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "46",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "47",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "49",
+      "Position": "144,240",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "39",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "41",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "50",
+      "Position": "144,-204",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "38",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "40",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "51",
+      "Position": "288,0",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "50",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "49",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Lerp",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Fraction": 0.46544787,
+      "Identifier": "52",
+      "Position": "576,672",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "51",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "48",
+        "Output": "Result"
+      },
+      "C": {
+        "Identifier": "10",
+        "Output": "Y"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "RockSide_N",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Normal",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Linear",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "53",
+      "Position": "-540,3780",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "SandSide_N",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "54",
+      "Position": "-552,4236",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "DirtSide_N",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "55",
+      "Position": "-540,3984",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "GrassSide_N",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "56",
+      "Position": "-552,3552",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "SandTop_N",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "57",
+      "Position": "-528,3036",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "GrassTop_N",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Normal",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Linear",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "58",
+      "Position": "-528,2412",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "DirtTop_N",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "59",
+      "Position": "-528,2820",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "RockTop_N",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "60",
+      "Position": "-528,2616",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "35",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "61",
+      "Position": "-144,2388",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "58",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "62",
+      "Position": "-144,2496",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "58",
+        "Output": "G"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "63",
+      "Position": "0,2376",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "61",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "64",
+      "Position": "0,2496",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "62",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "DotProduct",
+      "Identifier": "65",
+      "Position": "156,2436",
+      "HandleOffsets": {},
+      "InputA": {
+        "Identifier": "63",
+        "Output": "Result"
+      },
+      "InputB": {
+        "Identifier": "64",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "66",
+      "Position": "372,2436",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "65",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "67",
+      "Position": "504,2436",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "66",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Sqrt",
+      "Identifier": "68",
+      "Position": "660,2436",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "67",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CombineVector",
+      "DefaultX": 0,
+      "DefaultY": 0,
+      "DefaultZ": 0,
+      "DefaultW": 0,
+      "Identifier": "69",
+      "Position": "792,2304",
+      "HandleOffsets": {},
+      "X": {
+        "Identifier": "63",
+        "Output": "Result"
+      },
+      "Y": {
+        "Identifier": "64",
+        "Output": "Result"
+      },
+      "Z": {
+        "Identifier": "68",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "70",
+      "Position": "480,2676",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "78",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "71",
+      "Position": "-168,2736",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "60",
+        "Output": "G"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "72",
+      "Position": "-24,2616",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "75",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "DotProduct",
+      "Identifier": "73",
+      "Position": "132,2676",
+      "HandleOffsets": {},
+      "InputA": {
+        "Identifier": "72",
+        "Output": "Result"
+      },
+      "InputB": {
+        "Identifier": "76",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Sqrt",
+      "Identifier": "74",
+      "Position": "636,2676",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "70",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "75",
+      "Position": "-168,2628",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "60",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "76",
+      "Position": "-24,2736",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "71",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CombineVector",
+      "DefaultX": 0,
+      "DefaultY": 0,
+      "DefaultZ": 0,
+      "DefaultW": 0,
+      "Identifier": "77",
+      "Position": "768,2544",
+      "HandleOffsets": {},
+      "X": {
+        "Identifier": "72",
+        "Output": "Result"
+      },
+      "Y": {
+        "Identifier": "76",
+        "Output": "Result"
+      },
+      "Z": {
+        "Identifier": "74",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "78",
+      "Position": "348,2676",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "73",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "79",
+      "Position": "444,2904",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "87",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "80",
+      "Position": "-204,2964",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "59",
+        "Output": "G"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "81",
+      "Position": "-60,2844",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "84",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "DotProduct",
+      "Identifier": "82",
+      "Position": "96,2904",
+      "HandleOffsets": {},
+      "InputA": {
+        "Identifier": "81",
+        "Output": "Result"
+      },
+      "InputB": {
+        "Identifier": "85",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Sqrt",
+      "Identifier": "83",
+      "Position": "600,2904",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "79",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "84",
+      "Position": "-204,2856",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "59",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "85",
+      "Position": "-60,2964",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "80",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CombineVector",
+      "DefaultX": 0,
+      "DefaultY": 0,
+      "DefaultZ": 0,
+      "DefaultW": 0,
+      "Identifier": "86",
+      "Position": "732,2772",
+      "HandleOffsets": {},
+      "X": {
+        "Identifier": "81",
+        "Output": "Result"
+      },
+      "Y": {
+        "Identifier": "85",
+        "Output": "Result"
+      },
+      "Z": {
+        "Identifier": "83",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "87",
+      "Position": "312,2904",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "82",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "88",
+      "Position": "432,3108",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "96",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "89",
+      "Position": "-216,3168",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "57",
+        "Output": "G"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "90",
+      "Position": "-72,3048",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "93",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "DotProduct",
+      "Identifier": "91",
+      "Position": "84,3108",
+      "HandleOffsets": {},
+      "InputA": {
+        "Identifier": "90",
+        "Output": "Result"
+      },
+      "InputB": {
+        "Identifier": "94",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Sqrt",
+      "Identifier": "92",
+      "Position": "588,3108",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "88",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "93",
+      "Position": "-216,3060",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "57",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "94",
+      "Position": "-72,3168",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "89",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CombineVector",
+      "DefaultX": 0,
+      "DefaultY": 0,
+      "DefaultZ": 0,
+      "DefaultW": 0,
+      "Identifier": "95",
+      "Position": "720,2976",
+      "HandleOffsets": {},
+      "X": {
+        "Identifier": "90",
+        "Output": "Result"
+      },
+      "Y": {
+        "Identifier": "94",
+        "Output": "Result"
+      },
+      "Z": {
+        "Identifier": "92",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "96",
+      "Position": "300,3108",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "91",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "97",
+      "Position": "396,3600",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "105",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "98",
+      "Position": "-252,3660",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "56",
+        "Output": "G"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "99",
+      "Position": "-108,3540",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "102",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "DotProduct",
+      "Identifier": "100",
+      "Position": "48,3600",
+      "HandleOffsets": {},
+      "InputA": {
+        "Identifier": "99",
+        "Output": "Result"
+      },
+      "InputB": {
+        "Identifier": "103",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Sqrt",
+      "Identifier": "101",
+      "Position": "552,3600",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "97",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "102",
+      "Position": "-252,3552",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "56",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "103",
+      "Position": "-108,3660",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "98",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CombineVector",
+      "DefaultX": 0,
+      "DefaultY": 0,
+      "DefaultZ": 0,
+      "DefaultW": 0,
+      "Identifier": "104",
+      "Position": "684,3480",
+      "HandleOffsets": {},
+      "X": {
+        "Identifier": "99",
+        "Output": "Result"
+      },
+      "Y": {
+        "Identifier": "103",
+        "Output": "Result"
+      },
+      "Z": {
+        "Identifier": "101",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "105",
+      "Position": "264,3600",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "100",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "106",
+      "Position": "396,3840",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "114",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "107",
+      "Position": "-252,3900",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "53",
+        "Output": "G"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "108",
+      "Position": "-108,3780",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "111",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "DotProduct",
+      "Identifier": "109",
+      "Position": "48,3840",
+      "HandleOffsets": {},
+      "InputA": {
+        "Identifier": "108",
+        "Output": "Result"
+      },
+      "InputB": {
+        "Identifier": "112",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Sqrt",
+      "Identifier": "110",
+      "Position": "552,3840",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "106",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "111",
+      "Position": "-252,3792",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "53",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "112",
+      "Position": "-108,3900",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "107",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CombineVector",
+      "DefaultX": 0,
+      "DefaultY": 0,
+      "DefaultZ": 0,
+      "DefaultW": 0,
+      "Identifier": "113",
+      "Position": "684,3720",
+      "HandleOffsets": {},
+      "X": {
+        "Identifier": "108",
+        "Output": "Result"
+      },
+      "Y": {
+        "Identifier": "112",
+        "Output": "Result"
+      },
+      "Z": {
+        "Identifier": "110",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "114",
+      "Position": "264,3840",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "109",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "115",
+      "Position": "384,4056",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "123",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "116",
+      "Position": "-264,4116",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "55",
+        "Output": "G"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "117",
+      "Position": "-120,3996",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "120",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "DotProduct",
+      "Identifier": "118",
+      "Position": "36,4056",
+      "HandleOffsets": {},
+      "InputA": {
+        "Identifier": "117",
+        "Output": "Result"
+      },
+      "InputB": {
+        "Identifier": "121",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Sqrt",
+      "Identifier": "119",
+      "Position": "540,4056",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "115",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "120",
+      "Position": "-264,4008",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "55",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "121",
+      "Position": "-120,4116",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "116",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CombineVector",
+      "DefaultX": 0,
+      "DefaultY": 0,
+      "DefaultZ": 0,
+      "DefaultW": 0,
+      "Identifier": "122",
+      "Position": "672,3936",
+      "HandleOffsets": {},
+      "X": {
+        "Identifier": "117",
+        "Output": "Result"
+      },
+      "Y": {
+        "Identifier": "121",
+        "Output": "Result"
+      },
+      "Z": {
+        "Identifier": "119",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "123",
+      "Position": "252,4056",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "118",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Saturate",
+      "Identifier": "124",
+      "Position": "372,4308",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "132",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "125",
+      "Position": "-276,4368",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "54",
+        "Output": "G"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "126",
+      "Position": "-132,4248",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "129",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "DotProduct",
+      "Identifier": "127",
+      "Position": "24,4308",
+      "HandleOffsets": {},
+      "InputA": {
+        "Identifier": "126",
+        "Output": "Result"
+      },
+      "InputB": {
+        "Identifier": "130",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Sqrt",
+      "Identifier": "128",
+      "Position": "528,4308",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "124",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 2,
+      "Identifier": "129",
+      "Position": "-276,4260",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "54",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": -1,
+      "Identifier": "130",
+      "Position": "-132,4368",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "125",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CombineVector",
+      "DefaultX": 0,
+      "DefaultY": 0,
+      "DefaultZ": 0,
+      "DefaultW": 0,
+      "Identifier": "131",
+      "Position": "660,4188",
+      "HandleOffsets": {},
+      "X": {
+        "Identifier": "126",
+        "Output": "Result"
+      },
+      "Y": {
+        "Identifier": "130",
+        "Output": "Result"
+      },
+      "Z": {
+        "Identifier": "128",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "OneMinus",
+      "Identifier": "132",
+      "Position": "240,4308",
+      "HandleOffsets": {},
+      "In": {
+        "Identifier": "127",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Normalize",
+      "Identifier": "133",
+      "Position": "1692,2700",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "140",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "134",
+      "Position": "1116,2316",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "69",
+        "Output": "XYZ"
+      },
+      "B": {
+        "Identifier": "33",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "135",
+      "Position": "1104,2592",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "77",
+        "Output": "XYZ"
+      },
+      "B": {
+        "Identifier": "36",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "136",
+      "Position": "1104,2784",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "86",
+        "Output": "XYZ"
+      },
+      "B": {
+        "Identifier": "34",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "137",
+      "Position": "1116,3012",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "95",
+        "Output": "XYZ"
+      },
+      "B": {
+        "Identifier": "37",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "138",
+      "Position": "1308,2460",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "134",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "135",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "139",
+      "Position": "1320,2892",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "136",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "137",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "140",
+      "Position": "1476,2688",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "138",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "139",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Lerp",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Fraction": 0.5,
+      "Identifier": "141",
+      "Position": "2076,3360",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "149",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "133",
+        "Output": "Result"
+      },
+      "C": {
+        "Identifier": "10",
+        "Output": "Y"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "142",
+      "Position": "1332,4104",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "147",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "146",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "143",
+      "Position": "1116,3804",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "113",
+        "Output": "XYZ"
+      },
+      "B": {
+        "Identifier": "36",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "144",
+      "Position": "1128,3528",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "104",
+        "Output": "XYZ"
+      },
+      "B": {
+        "Identifier": "33",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "145",
+      "Position": "1320,3672",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "144",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "143",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "146",
+      "Position": "1128,4224",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "131",
+        "Output": "XYZ"
+      },
+      "B": {
+        "Identifier": "37",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "147",
+      "Position": "1116,3996",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "122",
+        "Output": "XYZ"
+      },
+      "B": {
+        "Identifier": "34",
+        "Output": "Out"
+      }
+    },
+    {
+      "_class": "Add",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "148",
+      "Position": "1488,3900",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "145",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "142",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Normalize",
+      "Identifier": "149",
+      "Position": "1740,3912",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "148",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "RoadMask",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "150",
+      "Position": "312,4812",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "158",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "BldgMask",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "151",
+      "Position": "312,5016",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "158",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Float2",
+      "Min": "0,0",
+      "Max": "1,1",
+      "Value": "0,0",
+      "Name": "OverlayOrigin",
+      "IsAttribute": false,
+      "UI": {
+        "Type": "Default",
+        "Step": 0,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "152",
+      "Position": "-648,5232",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "Float",
+      "Min": 0,
+      "Max": 1,
+      "Value": 0,
+      "Name": "InvMetersPerTexel",
+      "IsAttribute": false,
+      "UI": {
+        "Type": "Default",
+        "Step": 0,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "153",
+      "Position": "-648,5364",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "WorldPosition",
+      "Identifier": "154",
+      "Position": "-648,5448",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "SplitVector",
+      "Identifier": "155",
+      "Position": "-408,5448",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "154",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CombineVector",
+      "DefaultX": 0,
+      "DefaultY": 0,
+      "DefaultZ": 0,
+      "DefaultW": 0,
+      "Identifier": "156",
+      "Position": "-156,5448",
+      "HandleOffsets": {},
+      "X": {
+        "Identifier": "155",
+        "Output": "X"
+      },
+      "Y": {
+        "Identifier": "155",
+        "Output": "Z"
+      }
+    },
+    {
+      "_class": "Subtract",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "157",
+      "Position": "120,5472",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "152",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "156",
+        "Output": "XY"
+      }
+    },
+    {
+      "_class": "Multiply",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Identifier": "158",
+      "Position": "192,5388",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "153",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "157",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "CommentNode",
+      "Size": "1380,444",
+      "Color": "Green",
+      "Title": "OverlayUV",
+      "Description": "",
+      "Layer": 1,
+      "Identifier": "159",
+      "Position": "-720,5208",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "RoadAlbedo",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "160",
+      "Position": "1164,5376",
+      "HandleOffsets": {},
+      "Coords": {
+        "Identifier": "158",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Reroute",
+      "Comment": "RoadMask",
+      "Identifier": "161",
+      "Position": "576,4872",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "150",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "Reroute",
+      "Comment": "BldgMask",
+      "Identifier": "162",
+      "Position": "588,5076",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "151",
+        "Output": "R"
+      }
+    },
+    {
+      "_class": "SmoothStep",
+      "DefaultInput": 0,
+      "DefaultEdge1": 0,
+      "DefaultEdge2": 0,
+      "Identifier": "163",
+      "Position": "744,4872",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "161",
+        "Output": "Result"
+      },
+      "Edge1": {
+        "Identifier": "164",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Float",
+      "Min": 0,
+      "Max": 1,
+      "Value": 0.02,
+      "Name": "RoadEdgeFeather",
+      "IsAttribute": false,
+      "UI": {
+        "Type": "Default",
+        "Step": 0,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "164",
+      "Position": "516,4908",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "Reroute",
+      "Comment": "FeatheredAlphaRoads",
+      "Identifier": "165",
+      "Position": "1020,4908",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "163",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Lerp",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Fraction": 0.5,
+      "Identifier": "166",
+      "Position": "1896,4380",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "52",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "160",
+        "Output": "Result"
+      },
+      "C": {
+        "Identifier": "165",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Lerp",
+      "DefaultA": 0,
+      "DefaultB": 1,
+      "Fraction": 0.5,
+      "Identifier": "167",
+      "Position": "2244,4380",
+      "HandleOffsets": {},
+      "A": {
+        "Identifier": "168",
+        "Output": "Result"
+      },
+      "B": {
+        "Identifier": "169",
+        "Output": "Result"
+      },
+      "C": {
+        "Identifier": "162",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "Reroute",
+      "Comment": "Roads\u002BBase",
+      "Identifier": "168",
+      "Position": "2124,4404",
+      "HandleOffsets": {},
+      "Input": {
+        "Identifier": "166",
+        "Output": "Result"
+      }
+    },
+    {
+      "_class": "TextureSampler",
+      "Image": "materials/dev/white_color.tga",
+      "Sampler": {
+        "Filter": "Aniso",
+        "AddressU": "Wrap",
+        "AddressV": "Wrap"
+      },
+      "UI": {
+        "Name": "BldgAlbedo",
+        "IsAttribute": false,
+        "Default": "1,1,1,1",
+        "Extension": "Color",
+        "CustomExtension": null,
+        "ShowExtension": true,
+        "Processor": "None",
+        "ColorSpace": "Srgb",
+        "ImageFormat": "DXT5",
+        "SrgbRead": true,
+        "Priority": 0,
+        "PrimaryGroup": {
+          "Name": null,
+          "Priority": 0
+        },
+        "SecondaryGroup": {
+          "Name": null,
+          "Priority": 0
+        }
+      },
+      "Identifier": "169",
+      "Position": "1164,5112",
+      "HandleOffsets": {}
+    }
+  ]
+}
